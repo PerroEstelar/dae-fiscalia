@@ -5,10 +5,10 @@ def norm(t):
     return t.split()
 NUM = {'1989': 'mil novecientos ochenta y nueve', '2007': 'dos mil siete', '1988': 'mil novecientos ochenta y ocho',
        '876': 'ochocientos setenta y seis', '2024': 'dos mil veinticuatro', '599': 'quinientos noventa y nueve',
-       '2000': 'dos mil', '3': 'tres', '5': 'cinco', '3.5': 'tres punto cinco'}
+       '2000': 'dos mil', '3': 'tres', '5': 'cinco', '3.5': 'tres punto cinco', '3,5': 'tres punto cinco'}
 j = json.load(open(sys.argv[1], encoding='utf-8'))
 txt = j['text']
-for k, v in NUM.items():
+for k, v in sorted(NUM.items(), key=lambda kv: -len(kv[0])):
     txt = re.sub(r'\b%s\b' % re.escape(k), v, txt)
 a = norm(open(sys.argv[2], encoding='utf-8').read()); b = norm(txt)
 sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
