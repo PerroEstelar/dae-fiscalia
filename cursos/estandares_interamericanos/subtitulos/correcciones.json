@@ -1,0 +1,50 @@
+{
+ "_todos": [
+  [
+   "\\b([Ll])a fiscalía\\b",
+   "\\1a Fiscalía"
+  ],
+  [
+   "\"?Estándares [Ii]nteramericanos de [Ii]nvestigación de [Gg]raves [Vv]iolaciones a los [Dd]erechos [Hh]umanos\"?",
+   "«Estándares interamericanos de investigación de graves violaciones a los derechos humanos»"
+  ],
+  [
+   "(?<!\\S)\"(?=\\S)",
+   "«"
+  ],
+  [
+   "(?<=\\S)\"(?=[\\s.,;:?!]|$)",
+   "»"
+  ],
+  [
+   "\\bMoron\\b",
+   "Morón"
+  ],
+  [
+   "\\bGineth\\b",
+   "Jineth"
+  ],
+  [
+   "\\b[Ss]istema [Ii]nteramericano\\b",
+   "sistema interamericano"
+  ],
+  [
+   "\\bProtocolo de Minesota\\b",
+   "Protocolo de Minnesota"
+  ]
+ ],
+ "_despues": [
+  [
+   "\\bley (\\d{3,})",
+   "Ley \\1"
+  ],
+  [
+   "\\bauto (\\d{3,})",
+   "Auto \\1"
+  ],
+  [
+   "(\\d)\\s?%",
+   "\\1 %"
+  ]
+ ]
+}
