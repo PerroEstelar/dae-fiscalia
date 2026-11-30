@@ -1,0 +1,24 @@
+{
+ "origen": "delitosinformaticos - CURSO - INICIO - 24NOV-v3.mp4",
+ "entrega": "delitosinformaticos - CURSO - INICIO - 24NOV-v4.mp4",
+ "cuadros_antes": 5904,
+ "cuadros": 5881,
+ "dura": 245.287,
+ "cortes": [
+  {
+   "a": 102.394,
+   "b": 102.7276,
+   "fa": 2455,
+   "fb": 2463,
+   "que": "actuales de, [de] de la ciberdelincuencia"
+  },
+  {
+   "a": 191.1493,
+   "b": 191.7749,
+   "fa": 4583,
+   "fb": 4598,
+   "que": "de ci-- de cierre: queda \"de\" + \"cierre\""
+  }
+ ],
+ "bytes": 334240988
+}

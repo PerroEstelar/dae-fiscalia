@@ -2,7 +2,7 @@
 
 | video (nombre en Drive) | subtítulos | dura | id del `.srt` en Drive |
 |---|---|---|---|
-| `delitosinformaticos - CURSO - INICIO - 24NOV-v3` | 64 | 4:06 | `18G5NtweUcJ7MZsAltKdraE3dSkYdCQFG` |
+| `delitosinformaticos - CURSO - INICIO - 24NOV-v4` | 64 | 4:05 | `1iEuofPJ2WPoilHdl4lp0bRkBdfukBFs7` |
 | `delitosinformaticos - U1 - INICIO - 24NOV-v2` | 53 | 3:29 | `1w6D_oAa6It55-CPvsa83LhkU7CqYKi1y` |
 | `delitosinformaticos - U1 - CIERRE - 24NOV-v3` | 50 | 3:08 | `1FqHeDfFn9KweD-OmoFSfI5HZqfYie-2e` |
 | `delitosinformaticos - U2 - INICIO - 24NOV-v2` | 52 | 3:15 | `1MbOldgSlIgqbJTGaLqj-Vipx1cyaqDc1` |
@@ -27,3 +27,5 @@ lado del video, y copia junto al video en `05 EXPORTS`. Método: `herramientas/s
   «pasamos»).
 - Quedan como se oyen: «qué se perdió, qué no por pedirlo a tiempo» (inicio de la U3) y «¿Cada orden que dice qué busco
   y para probar qué?» (cierre de la U3). En el inicio de la U4 «condocumentada» (Scribe) va «documentada».
+- 30 nov: la presentación del curso pasó a v4 (se quitaron dos tropiezos del profesor, 0,96 s en total). El `.srt` es el de la
+  v3 con los tiempos corridos: mismos 64 subtítulos y mismo texto. Detalle en `../profe_hs/README.md`.

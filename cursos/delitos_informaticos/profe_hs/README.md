@@ -85,7 +85,7 @@ medido en RMS de 10 ms, y llevan 6 cuadros de mezcla. El detalle está en cada p
 
 | plan | pieza | cortes |
 |---|---|---|
-| `plan_dxci` | presentación del curso | «de Buda-» (el Convenio de Buda- de Budapest) y «su--» (vuelve su-- sobre su decisión) |
+| `plan_dxci` | presentación del curso | «de Buda-» (el Convenio de Buda- de Budapest) y «su--» (vuelve su-- sobre su decisión). La v4 (30 nov) quitó otros dos tropiezos, ya sobre el video entregado: «actuales de, [de]» y «ci-- de cierre» (ver «Ajuste del 30 nov») |
 | `plan_dxcc` | cierre del curso | — |
 | `plan_dxu1i` / `plan_dxu1c` | U1 inicio / cierre | cierre: «a--» (pasamos a-- de comprender) |
 | `plan_dxu2i` / `plan_dxu2c` | U2 inicio / cierre | inicio: sale «Listo.»; cierre: «instrusión-- la», «ileti--» |
@@ -114,7 +114,7 @@ Carpeta: Delitos Informáticos › [VIDEOS PROFE - GRABACIONES 24 NOV](https://d
 
 | pieza | video | dura | .srt |
 |---|---|---|---|
-| presentación del curso | [CURSO - INICIO - 24NOV-v3](https://drive.google.com/file/d/14LKKfPPtGXVcmXOyop5gDmlGlIJGJKlY/view) | 4:06 | [64](https://drive.google.com/file/d/18G5NtweUcJ7MZsAltKdraE3dSkYdCQFG/view) |
+| presentación del curso | [CURSO - INICIO - 24NOV-v4](https://drive.google.com/file/d/15ep8R2RZ-oCKzDQ7OqoYnVz4sj3_OuJB/view) | 4:05 | [64](https://drive.google.com/file/d/1iEuofPJ2WPoilHdl4lp0bRkBdfukBFs7/view) |
 | U1 inicio | [U1 - INICIO - 24NOV-v2](https://drive.google.com/file/d/1ArB0gFz3a_DeXxNhuONmgC-l9UzQ3IN_/view) | 3:29 | [53](https://drive.google.com/file/d/1w6D_oAa6It55-CPvsa83LhkU7CqYKi1y/view) |
 | U1 cierre | [U1 - CIERRE - 24NOV-v3](https://drive.google.com/file/d/11mtWBl1EBjMh5IqGrJWiPDKhj9FfqMug/view) | 3:08 | [50](https://drive.google.com/file/d/1FqHeDfFn9KweD-OmoFSfI5HZqfYie-2e/view) |
 | U2 inicio | [U2 - INICIO - 24NOV-v2](https://drive.google.com/file/d/1_AsEEx0fQiKb49PIRIofn1ABT9FK6s35/view) | 3:15 | [52](https://drive.google.com/file/d/1MbOldgSlIgqbJTGaLqj-Vipx1cyaqDc1/view) |
@@ -129,8 +129,32 @@ Carpeta: Delitos Informáticos › [VIDEOS PROFE - GRABACIONES 24 NOV](https://d
   byte contra lo que guarda Drive (copia de servidor a `_MA subidas`, que después fue a la papelera).
 - Versiones anteriores, en [`_anteriores`](https://drive.google.com/drive/folders/1Kt4txMzQ1yW-OlP9CK6RKZzjm7EwGa4a) y en
   `05 EXPORTS\_anteriores`: las v1 con rótulo y «SUAREZ», y las v2 de la presentación y del cierre de la U1 (v1 → v2:
-  sale «de Buda-»; el corte de la U1 se llevaba el «-mos» de «pasamos»: lo cazó Scribe al hacer los subtítulos).
+  sale «de Buda-»; el corte de la U1 se llevaba el «-mos» de «pasamos»: lo cazó Scribe al hacer los subtítulos), y la v3 de la presentación del curso (v3 → v4, 30 nov: salen «actuales de, [de]» y
+  «ci-- de cierre»).
 - **El conector de Drive ya no puede mover lo que sube Drive para escritorio** (24 nov: «The caller does not have
   permission to move this file», `canMoveItemWithinDrive: false` aunque el dueño es Sebastián). Se hizo así: copia de
   servidor a la carpeta final; los originales de paso se movieron en G: a la carpeta de verificación y esa carpeta,
   creada por el conector, se mandó a la papelera con todo adentro.
+
+## Ajuste del 30 nov: presentación del curso, v4
+
+Sebastián (30 nov): «Delitos informáticos. Video de inicio. Hay como un error del profesor, editemos». No dio el minuto:
+se buscó con Scribe sobre la v3 y salieron dos tropiezos del profesor que no estaban en los subtítulos (el texto ya
+venía limpio).
+
+| minuto en la v3 | se oye | se quita | queda |
+|---|---|---|---|
+| 1:42,39 | «actuales de, de la ciberdelincuencia» | 0,334 s (cuadros 2455–2463) | «actuales de la ciberdelincuencia» |
+| 3:11,15 | «de ci-- de cierre en cada unidad» | 0,626 s (cuadros 4583–4598) | «de cierre en cada unidad» |
+
+- **Cómo:** se corta de la entrega ya compuesta (no se vuelve a componer), con `ajustes/cortar_dxci_v4.py`; cortes directos,
+  porque son de menos de 1 s, con fundido de 12 ms en el sonido en cada borde. Se recodifica en x264 CRF 18 (≈10,7 Mb/s;
+  la v3 salió a 5,1 Mb/s de la placa NVIDIA), AAC 192 k, 1080p a 23,976, bt709: misma imagen, mismo nivel y mismo color.
+  Dura 245,287 s (4:05), 5881 cuadros (5904 − 23), audio y video del mismo largo.
+- **Revisión:** Scribe sobre la v4: ya no están los dos tropiezos y el resto del texto es igual. Empalmes sin clic (el salto
+  máximo de muestra queda dentro del de la voz alrededor) y sin salto de imagen (cuadros 2452–2459 y 4572–4579).
+- **Subtítulos:** los mismos 64 y el mismo texto; los tiempos corren 0,334 s desde el fin del 27 y 0,959 s desde el 53.
+  Mismo formato que la v3 (UTF-8 sin BOM, CRLF, 5579 bytes).
+- **Entrega:** carpeta de Drive y `05 EXPORTS`; la v3 (video y `.srt`) pasó a `_anteriores` en las dos. mp4 de 334 240 988
+  bytes, igual byte a byte entre `05 EXPORTS` y lo que guarda Drive (SHA-256 en `ajustes/entrega_v4.json`).
+- **Aula 124:** no se tocó ni se reemplazó el video (falta que Sebastián decida si va).
