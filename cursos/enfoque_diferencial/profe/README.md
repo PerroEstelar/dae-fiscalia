@@ -135,6 +135,55 @@ y `ajusta.py` recorta a tiempo de lectura (10 car/s) y quita solapes.
   `D:\DAE\_tmp\ed_profes\master`, se usa para la entrega, se verifica y va a la papelera de
   Windows. En `05 EXPORTS\_master` queda un `LEER` que lo dice.
 
+## Voz: «Directiva 0005 de 2021» (U4) y «artículo 104A» (U5) — cierres v4 (30 nov – 1 dic 2026)
+
+Nota de revisión de la Fiscalía sobre el audio de los videos: “«Directiva 0005 de 2021» en el cierre de la U4;
+«artículo 104A» en el cierre de la U5. La transcripción ya lo corrige.” (la sigla del caso 2 va en
+`../README.md`). Los `.srt` de Drive y el cartón de U4 todavía decían «Directiva 012» y «artículo 104».
+
+| video | la voz decía | la voz dice ahora | cartón | `.srt` |
+|---|---|---|---|---|
+| U4 cierre | «de acuerdo con la Directiva cero doce» | «…Directiva cero cero cero cinco de dos mil veintiuno» | `c54_directiva`: «Directiva 0005 de 2021» (decía «Directiva 012»; `VERSIONES` en `plan_ed4c.py`, rehecho con `reparchar.py`) | cue 389 |
+| U5 cierre | «en el artículo ciento cuatro del Código Penal» | «…artículo ciento cuatro A del Código Penal» | ya decía «104A» | cue 318 |
+
+- **Voz.** No se volvió a grabar: con el visto bueno de Sebastián se clonó la voz del profe en ElevenLabs (Instant Voice
+  Clone, 10 tramos de 194 s en total sacados de sus propios videos; id `79tLXeYR1eL6g5vmch85`, queda en la cuenta de
+  Sebastián y se puede borrar). `../../../herramientas/voz/ed_profe_tomas.py` pide seis tomas por frase, con el texto vecino
+  como contexto, y las transcribe. Del clon solo se usa lo mínimo: en U5 «cuatro A del» (0,84 s) y en U4
+  «tiva cero cero cero cinco de dos mil veintiuno» (2,66 s); todo lo demás es la voz del profe, muestra por muestra.
+- **Empalme** (`../../../herramientas/voz/ed_profe_parche.py`, `python ed_profe_parche.py U5 todo`): cortes en cierres de
+  consonante o pausas, toma al nivel de las palabras previas, limitador al pico de la entrega, fundidos de 8 ms. La voz
+  nueva dura más que la vieja, así que el segundo corte se calcula para que la diferencia sea EXACTAMENTE `n` cuadros
+  (`n` × 2002 muestras): **U5 +10 cuadros (0,417 s), U4 +38 cuadros (1,585 s)**.
+- **Video.** Para que labios y voz no se desfasen se alargan esos cuadros reciclando el gesto del propio profe (ping-pong
+  de una ventana de `n`/2 + 1 cuadros, con el cartón quieto y la cara casi quieta en los dos puntos de reflexión; la
+  ventana se busca sola: U4 cuadros 36906–36925, U5 cuadros 29979–29984). Solo se recodifica entre los cuadros clave que
+  rodean el alargue (receta de `mp4_entrega.VIDEO`; el SPS/PPS sale idéntico con las etiquetas de color como opciones de
+  entrada y `setsar=1`); el resto se copia paquete a paquete. Todo lo que viene después se corre `n` cuadros: audio,
+  video y `.srt` (U5: 110 cues; U4: 6).
+- **Audio.** AAC LC 48 kHz estéreo a 256 kb/s re-codificado desde el empalme (el de Resolve era de 179 kb/s): fuera del
+  parche 48 dB de relación con el original, mismo sonido (−16,0 LUFS; pico −2,0 U4 y −2,2 U5 dBFS), sin desfase.
+- **Verificación** (`verifica`): cuadros = viejos + `n`; pts seguidos; cuadro clave en los empalmes; lo copiado,
+  idéntico paquete a paquete (U4 37 904 cuadros, U5 40 844); mismos SPS/PPS; decodificación completa sin errores; una
+  transcripción nueva del parche dice «directiva 0005 de 2021» / «artículo 104 A», y la palabra siguiente («Pero» /
+  «como») arranca exactamente `n` cuadros después que en la entrega vieja.
+- **Pendiente de quien revise.** El video de U4 repite, durante 1,6 s, un gesto del profe mientras la voz dice la cifra
+  (no se le leen los labios a esa velocidad, pero conviene mirarlo). Las líneas de Resolve `ED - U4 - CONTENIDO` y
+  `ED - U5 - CONTENIDO` (`.drt`) y las copias en el aula siguen con el video anterior; no se tocaron.
+
+| entrega (Drive, carpeta de profe) | bytes | Drive | `.srt` |
+|---|---|---|---|
+| `enfoquediferencial - U4 - CIERRE-v4.mp4` | 963.584.011 | `1yX9-5s6OlRw1CJOjW7ChYeoB1t9kiH0H` | `1eYzxeGOdbXiOSynGYudK0AWGlicPwPRm` |
+| `enfoquediferencial - U5 - CIERRE-v4.mp4` | 1.199.938.419 | `1_8j8kWoqKF-74StkqyyUWHut9oro2wZc` | `1Dzv5ZKt1AMCN4VnnRBDxLtGr-eF9GLxH` |
+
+- En disco: `…\UNIDAD 4\CONTENIDO\05 EXPORTS\enfoquediferencial - U4 - CONTENIDO-v4.mp4` y `…CIERRE-v4.srt` (igual en U5); las
+  v3 (y la v4 «solo cartón» de U4) pasaron a `_descartes`.
+- **Drive.** Subidas a `_ED subidas` y copiadas por servidor a la carpeta de profe; se comprobaron byte a byte contra lo
+  local con copias de servidor en `_ED subidas/_verif profe v4` (`15WUuv--Cgn0Mei81xNGn8FafpjRguA4D`). Los `.srt`
+  quedaron con tipo `application/octet-stream` (los v3 eran `application/x-subrip`). Las v3 de la carpeta de profe
+  (`1RpdgAMDjrGEuiMKXxPMNZPo0yT8-FFLd`, `1b_fd_E-rZnlPIbKcxKKlip8KSv7P_bDA`, `1J1dSWpInEPLg7iFhP5c8Nl0U_sbDmnnZ`,
+  `1FQHQ92nDNKrcWczbpHgqyA5qlanKa33R`) siguen ahí hasta que se pasen a `_anteriores` (`1V1yIxkiYvM7BH656mmdmaq2LOl-Ps3IX`).
+
 ## «Rrom» en los cartones: U3 cierre v4 y U4 cierre v3 (24 nov 2026)
 
 Revisión de la Fiscalía (Tatiana López): «la forma correcta de escribir es Rrom». Los `.srt` ya se habían corregido

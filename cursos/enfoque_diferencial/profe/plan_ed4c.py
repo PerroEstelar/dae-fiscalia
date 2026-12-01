@@ -16,8 +16,8 @@ globals().update(armar('ed_u4_contenido', 'UNIDAD 4/CONTENIDO', 'Unidad 4. Etnic
 
 # «Rrom» (24 nov 2026): revisión de la Fiscalía (Tatiana López), «la forma correcta de escribir es Rrom» (grafía del
 # Decreto 2957 de 2010). El cartón corregido se rinde como «… v2.mov» y la entrega es la v3 (`reparchar.py`).
-VERSION = 3
-VERSIONES = {'c16_afro_rom': 2}
+VERSION = 4
+VERSIONES = {'c16_afro_rom': 2, 'c54_directiva': 2}
 
 ITEMS = [
     ('lt01', 'lt', 2.2, 8.2, PROFE),
@@ -234,7 +234,7 @@ ITEMS = [
         'El enfoque étnico',
         'Se entrecruza con derechos fundamentales individuales y colectivos de las comunidades indígenas.')),
     ('c54_directiva', 'carton', 1515.4, 1525.8, c_nota(
-        'Directiva 012',
+        'Directiva 0005 de 2021',
         'La Fiscalía puede provocar o ser parte de estos conflictos interjurisdiccionales.')),
     ('c55_final', 'carton', 1525.9, 1538.8, cita(
         'Un cuidadoso enfoque diferencial étnico desde los primeros momentos, que evite retroprocesos y no '
