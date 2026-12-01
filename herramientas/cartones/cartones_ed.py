@@ -267,6 +267,18 @@ def comprobar_arreglo(crudo, frase):
     return True, ''
 
 
+# 30 nov 2026 (revision de Sebastian): el carton dice «LGBTIQ» aunque la voz diga «LGBTI». Es el unico cambio
+# de palabras que se permite en pantalla y se hace DESPUES de comprobar el verbatim: el trozo sigue siendo
+# el del guion (`frase_cruda`) y la voz y los subtitulos no se tocan. `\b` no toca «LGBTIQ» si ya viene asi.
+EN_PANTALLA = {'LGBTI': 'LGBTIQ'}
+
+
+def en_pantalla(frase):
+    for a, b in EN_PANTALLA.items():
+        frase = re.sub(r'\b%s\b' % a, b, frase)
+    return frase
+
+
 def presentar(trozo, primero_del_bloque, empieza_oracion):
     t = trozo
     if t.count('»') > t.count('«'):
@@ -353,6 +365,7 @@ def calcula(clave):
         frase = presentar(trozo, primero, empieza)
         ok, motivo = comprobar_arreglo(trozo, frase)
         assert ok, (clave, motivo, frase)
+        frase = en_pantalla(frase)
         piezas.append({'tema': clave, 'bloque': bl, 'ini': ini, 'como': como,
                        'fin_bloque': fin_bloque, 'frase': frase,
                        'frase_cruda': trozo, 'arreglado': frase != trozo,
@@ -423,8 +436,12 @@ def calcula(clave):
 # corta donde entra el rotulo de Yaneth (236 -> 106 cuadros).
 # 24 nov (C1, revisión de la Fiscalía): «con incapaz de resistir» pasa a «con incapacidad de resistir» en la
 # voz (`voz/incapacidad_c1.py`) y en el p03; el cartón nuevo va con otro nombre por la misma razón.
+# 30 nov 2026 (C2, Jairo Montero Salas): «LGBTI» pasa a «LGBTIQ» en los cartones p01 y p20; los nuevos van con
+# otro nombre por la misma razon (el media pool cachea el archivo).
 RENOMBRA = {'C4': {1: 'ED_C4_p01_carton_rotulo.mov'},
-            'C1': {3: 'ED_C1_p03_carton_incapacidad.mov'}}
+            'C1': {3: 'ED_C1_p03_carton_incapacidad.mov'},
+            'C2': {1: 'ED_C2_p01_carton_lgbtiq.mov',
+                   20: 'ED_C2_p20_carton_lgbtiq.mov'}}
 
 
 def renglones(t):

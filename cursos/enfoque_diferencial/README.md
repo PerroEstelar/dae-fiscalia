@@ -275,10 +275,11 @@ sincroniza, `update_file(parentId=VIDEOS)`.
 | C4 La niña del resguardo de Putumayo (4 nov, «export all 5 cases») | `ED_C4_v1.mp4` | 4422/4422 | −19,3 · −4,2 | 79 | `PRIO 2 - ENFOQUE DIFERENCIAL - CASO 4 LA NIÑA DEL RESGUARDO DE PUTUMAYO.mp4` · `14W63d4YqaqSkyk-Fva7H0Hcz2Np6gKNn` |
 | C5 La denuncia de Valentina (4 nov, tras su revisión) | `ED_C5_v1.mp4` | 4181/4181 | −19,3 · −4,2 | 47 | `PRIO 2 - ENFOQUE DIFERENCIAL - CASO 5 LA DENUNCIA DE VALENTINA.mp4` · `1fP0XJPaVtIvyk0mnHuL2C7aZyGsArCOP` |
 | C1 Édgar Molano, **re-entrega v3** (24 nov, «con incapacidad de resistir») | `ED_C1_v3.mp4` | 4964/4964 | −19,2 · −4,1 | 55 | `PRIO 2 - ENFOQUE DIFERENCIAL - CASO 1 EDGAR MOLANO - v3.mp4` · `1bbSYiyj1631g77X1-G-GpUHl030vUwnW` (la v2, `1y73bAumsCauu1EpopufJZHYtp0wBoCPa`, sigue en `VIDEOS`: el conector no la deja mover; va a mano a `VIDEOS/_anteriores`) |
+| C2 Jairo Montero Salas, **re-entrega v3** (30 nov, «LGBTI» → «LGBTIQ» en cartones, voz y srt) | `ED_C2_v3.mp4` | 6046/6046 | −19,1 · −4,1 | 83 | `PRIO 2 - ENFOQUE DIFERENCIAL - CASO 2 JAIRO MONTERO SALAS - v3.mp4` · `1mK9SC3ozAPeKTzyZZZXpPRrthYxD9foD`; srt `... - v3.srt` · `1rhFk6PHllLAoHyyyyssQt-6SUDpwSUnX` (la v1, `1BZUppd4nYSmb_06Ps86qqYYFDxJXD1-h`, sigue en `VIDEOS`: el conector no la deja mover, va a mano a `VIDEOS/_anteriores`; la v2 solo de cartones y su srt ya están en `_anteriores`) |
 
 El único «negro» de cada uno es el último cuadro del respiro (C1 194,44 s;
 C2 239,57 s; C3 210,42 s; C4 171,84 s; C5 161,79 s), el fundido horneado.
-**Los cinco están en `VIDEOS`.** C2 y C3 no se reexportaron: sus líneas
+**Los cinco están en `VIDEOS`.** C2 y C3 no se reexportaron en esa primera entrega (el C2 sí, el 30 nov: v3, más abajo): sus líneas
 coinciden con el plan y no tienen marcadores, y lo entregado salió de esas
 mismas líneas. El C4 se entrega hasta el último cuadro del outro (4422):
 Sebastián corrió la cama 19 cuadros y la línea mide 4441, pero esos 19 cuadros
@@ -306,6 +307,38 @@ ver si podemos ajustar el audio». Es el bloque a04 (Carlos), la imputación del
   `ExportAudio` (la trampa de la DA del 10 nov).
 - **Ojo**: el artículo 210 del Código Penal se titula «Acceso carnal o acto sexual abusivos con incapaz de resistir»;
   el cambio lo pidió la revisión y se hizo tal cual.
+
+## «LGBTI» → «LGBTIQ» en el caso 2 (30 nov 2026) — cartones, voz y srt, en SU línea v2, sin remontar
+
+Pedido de Sebastián: en el caso 2 (Jairo Montero Salas) donde dice «LGBTI» debe decir «LGBTIQ»; después pidió cambiar también
+el audio y los srt (la voz, letra por letra: ele, ge, be, te, i, cu).
+
+- **Cartones** (`cartones_ed.py`: `EN_PANTALLA = {'LGBTI': 'LGBTIQ'}`, aplicado en `calcula()`, y `RENOMBRA['C2']`):
+  `ED_C2_p01_carton_lgbtiq.mov` y `ED_C2_p20_carton_lgbtiq.mov`, mismos 188 y 243 cuadros y mismo lugar. Los viejos quedan
+  en `02 CARTONES` sin tocar.
+- **Voz** (`herramientas/voz/lgbtiq_c2.py`): tres bloques, con la voz de Pilar (`x6LHvMgpXmty838MUqHh`) deletreando
+  «ele ge be te i cu». Solo se reemplaza la palabra, no el bloque: b02 (+0,400 s; pausa 1,03 → 0,63 s), b16 (+0,140 s;
+  0,81 → 0,67 s) y b21 (+0,330 s; 1,05 → 0,72 s). La pausa que sigue a la palabra absorbe la diferencia, así que lo demás no
+  se mueve. Nivel igualado por el RMS de la voz que la precede y puntas acotadas. Se descartan las tomas cuyo corte quede a menos de
+  26 dB bajo el pico del bloque (b16 y b21 necesitaron una segunda toma). `ED_C2_NARRADOR_v2.wav` mide las mismas 10.803.139
+  muestras y fuera de los tres tramos (14,282–17,212; 167,690–173,160; 213,140–221,280 s del máster) es idéntico muestra a
+  muestra. STT del resultado: «LGBTIQ» en los tres.
+- **Srt** (`PRIO 2 - ENFOQUE DIFERENCIAL - CASO 2 JAIRO MONTERO SALAS - v3.srt`): cambian cinco cues: 4 («LGBTIQ en su ciudad»,
+  25,400–29,570), 46 y 47 («activistas LGBTIQ de la ciudad», 2:57,360–3:02,556 y 3:02,640–3:05,350) y 59 y 60 («LGBTIQ en la
+  región», 3:44,040–3:48,066 y 3:48,150–3:53,400). El resto es igual al srt original.
+- **Línea**: `cirugia_ed C2 v=2 cambiar` de los dos cartones y del máster (salió 1 y entró 1 en cada uno). `.drt` reexportado;
+  los anteriores a `10 TIMELINE SEBASTIAN/_descartes`.
+- **Entrega**: primero v2 (solo cartones), luego v3 (cartones + voz + srt): `ed_pieza C2 v=2 exportar entregas=3 verificar=3`.
+  6046/6046 cuadros, −19,1 LUFS · −4,1 dBFS como la v1; el video es idéntico al de la v2 (PSNR infinito en los 6046 cuadros) y el
+  audio es idéntico al de la v1 hasta el segundo 26 y después solo difiere en los tres bloques y en el residuo del AAC que les
+  sigue (−32 dB o menos bajo la señal), sin desfase (correlación con retraso 0 en los tramos entre bloques). El único negro es el
+  último cuadro del respiro (239,57 s).
+- **DaVinci**: el render con audio se quedaba en 0 %. La salida de monitor de Fairlight apuntaba a unos audífonos Bluetooth (CR-11) que
+  no estaban presentes (el log repetía «WASAPI: switching to AUTO because exclusive mode not allowed»); sin audio sí renderizaba. Se
+  cambió `Preferences\Fairlight\Monitoring\MonitorIO.xml` al Jabra LINK 230 (respaldo `MonitorIO.xml.antes_de_dispositivo_30nov`);
+  si se vuelve a usar el CR-11 hay que elegir esa salida otra vez en Fairlight. `StopRendering` no detiene un trabajo colgado: hay que
+  matar Resolve. La aceleración por hardware de la decodificación no era la causa (`config.dat` quedó como estaba).
+- **Aula**: la copia del video en el aula no se tocó; falta el sí de Sebastián.
 
 ## Estado
 
