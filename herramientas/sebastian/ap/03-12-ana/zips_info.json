@@ -1,0 +1,118 @@
+{
+ "ap-u1-l1-scorm12.zip": {
+  "cm": 6354,
+  "bytes": 9485353,
+  "sha": "33b6dc92240a3d44134dc7c8c82b618539e6d7c4b6cc28f870678a229e796889",
+  "antes": "ebeb5c38adbe49be7eea9b795c529ff1b41126634b14c223b7a521d0c3a3ebd3",
+  "n": 1,
+  "cambios": [
+   [
+    "unidad-01/leccion-01/index.html",
+    "3c5ceb679fde85dd"
+   ]
+  ],
+  "salen": []
+ },
+ "ap-u3-l1-scorm12.zip": {
+  "cm": 6364,
+  "bytes": 9629462,
+  "sha": "b23d634151a620f0039c4bd07527ae577bf6815d93a6d80454c82827ca0cb793",
+  "antes": "f1ffecc7dc6c9a5a5ffcbeabc6425a4ff09ae8cde71b4444f16cff4d972df770",
+  "n": 1,
+  "cambios": [
+   [
+    "unidad-03/comun/ap-vistas.css",
+    "f7495f8b868f5455"
+   ],
+   [
+    "unidad-03/comun/ap-vistas.js",
+    "da89968586b2baea"
+   ],
+   [
+    "unidad-03/leccion-01/index.html",
+    "87be679c1eb22159"
+   ]
+  ],
+  "salen": []
+ },
+ "ap-u3-l2-scorm12.zip": {
+  "cm": 6365,
+  "bytes": 20055892,
+  "sha": "be4227a8a6ff61e8017d781188162af65582014afbe3d2bb800b891cb314c206",
+  "antes": "1364fc6706ac28a9258687574ea2e8e3a1a917ba2efcc24bcc5895ac052e5d76",
+  "n": 2,
+  "cambios": [
+   [
+    "unidad-03/leccion-02/matriz.html",
+    "7790c8f4f956f83e"
+   ]
+  ],
+  "salen": []
+ },
+ "ap-u4-l1-scorm12.zip": {
+  "cm": 6368,
+  "bytes": 5987859,
+  "sha": "e98670529330056c9380b6042eeda1b197df042fb17604328c85bebae5937ef0",
+  "antes": "87192e02035d2fcafc2e0b7ada7f3187b610d5ae06d76e83aa3ae7547c6b5fe3",
+  "n": 1,
+  "cambios": [
+   [
+    "unidad-04/comun/ap-vistas.css",
+    "f7495f8b868f5455"
+   ],
+   [
+    "unidad-04/comun/ap-vistas.js",
+    "da89968586b2baea"
+   ],
+   [
+    "unidad-04/leccion-01/index.html",
+    "d435f9cdf22752ff"
+   ]
+  ],
+  "salen": []
+ },
+ "ap-u4-l2-scorm12.zip": {
+  "cm": 6369,
+  "bytes": 8009793,
+  "sha": "132855cfaf8733cff322fde9d44938c26e71614f1b44689143d4183e600b2051",
+  "antes": "499596094701f89398fc44916d3bc3872ba2a5a3c91a58a60c952e63e5c00ed9",
+  "n": 1,
+  "cambios": [
+   [
+    "unidad-04/comun/ap-vistas.css",
+    "f7495f8b868f5455"
+   ],
+   [
+    "unidad-04/comun/ap-vistas.js",
+    "da89968586b2baea"
+   ],
+   [
+    "unidad-04/leccion-02/index.html",
+    "ae0bb1abcded64c9"
+   ]
+  ],
+  "salen": []
+ },
+ "ap-u4-l3-scorm12.zip": {
+  "cm": 6848,
+  "bytes": 8202149,
+  "sha": "f66c54a7da77ca163a0a3f52556021c5f332a545928b369bc86e70c2a644f973",
+  "antes": "a3e892ff9fb4bdbba32c3eddcbfe9b0e870b278a54264b1f7baa5de853dc95a7",
+  "n": 1,
+  "cambios": [
+   [
+    "unidad-04/comun/ap-vistas.css",
+    "f7495f8b868f5455"
+   ],
+   [
+    "unidad-04/comun/ap-vistas.js",
+    "da89968586b2baea"
+   ],
+   [
+    "unidad-04/leccion-03/index.html",
+    "aa92861254ca9f0e"
+   ]
+  ],
+  "salen": []
+ }
+}
