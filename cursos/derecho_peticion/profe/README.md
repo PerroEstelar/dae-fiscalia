@@ -149,3 +149,41 @@ NVIDIA desde Resolve, ~5,4 Mb/s, −16,0 LUFS, pico −2,9.
 - **Verificada byte a byte** contra `05 EXPORTS` (`verif_dpcc.mp4` en `_MA subidas`, `D:\DAE\_tmp\dp_p\cc\verif.log`);
   después pasó a VIDEOS PROFE y la copia, a la papelera.
 
+## Cierre de la unidad 4 (2 dic 2026)
+
+Sebastián: «aquí puedes encontrar cierre y cierre unidad 4 de derechos de petición, tenemos que procesarlo con gráfica
+provisional y sacar sus srt, subirlo a su carpeta correspondiente en drive». En `E:\DAE MASTER\CURSO DERECHOS DE PETICION\`
+llegaron a las 18:34 y 18:35 dos archivos:
+
+- `Derecho de petición Unidad 4 cierre.mp4` (30:54,5): **nuevo**. Una sola toma, mismo profe, cámara y fondo.
+- `Derecho de petición - Cierre (1).mp4`: **es el mismo archivo** que `Derecho de petición - Cierre.mp4` (SHA-256
+  `814b1b86…a732` los dos), ya entregado el 21 nov como `derechodepeticion - CURSO - CIERRE-v1` con su `.srt`. No se rehízo.
+
+| plan | pieza | fuente | dura | cortes |
+|---|---|---|---|---|
+| `plan_dpu4c` | U4 cierre | `Derecho de petición Unidad 4 cierre.mp4` (30:54) | 29:35 | cinco arranques en falso que el profe anuncia, la espera del principio y «Finalizamos» |
+
+- Qué sale y por qué, con los bordes en RMS de 10 ms: el docstring del plan y `D:\DAE\_tmp\dp_p\u4c\bordes.txt`. Uno de los
+  cortes deja la segunda lectura con el cambio que él anuncia («…lo voy a cambiar por el seguimiento»).
+- **Arreglo en `lote/cadena_dp.py`:** las carpetas de la pieza se creaban solo para los planes de `PLANES`; un plan pasado por
+  argumento fallaba al escribir el compuesto (código 4294967294). Ahora se crean también para esos.
+- Resolve estaba en el proyecto vacío `_mcp_DP_inicio_curso_prueba_ruido` con el aviso «Software Update» abierto, que no dejaba
+  cargar otro proyecto: se cerró el aviso y se cargó «DAE MASTER - CURSOS» antes de la entrega.
+
+**Entrega** (21:29, hora de Colombia): render por la placa NVIDIA desde Resolve, 42.552 cuadros, ~5,4 Mb/s, −16,0 LUFS, pico
+−2,3. Hoja de revisión mirada (cartón de título con «Unidad 4. Gestión, cumplimiento y seguimiento de la acción de tutela»,
+rótulo, cartón de cierre y outro). Los cortes, comprobados en la transcripción de la entrega contra la de la grabación en los
+mismos tramos: 0,995 (las diferencias son cifras dichas en letras y tres palabras que Scribe oye distinto). **Verificada byte a
+byte** en Drive (`D:\DAE\_tmp\dp_p\u4c\verif.log`); la copia de verificación, a la papelera.
+
+**v2 con el ruido de ambiente corregido**, el mismo arreglo B que el 2 dic en el inicio del curso, las presentaciones de las
+unidades 3 y 4 y el cierre de la unidad 3 (ver `DP_Ruido_de_ambiente_otros_videos_2_diciembre.md` en el proyecto): voz de 17,07 a
+1757,71 s; ruido en las pausas −56,5 → −74,1 dBFS; voz −16,0 dBFS, sin cambio por bandas de más de 0,4 dB; −16,0 LUFS, pico −2,3;
+imagen idéntica a la v1 (MD5 del video `7d29dd84…`), audio de la v2 igual a la pista verificada, decodifica completa. Quedan
+atenuados tres sonidos sueltos, ninguno una palabra entera: 4:40,6 (los últimos 30 ms de «actuación», 12 dB), 5:01,0 (un sonido
+en la pausa antes de «deben», 30 ms) y 23:33,6 (un sonido de boca de 90 ms en la pausa entre «información» y «que»).
+
+| video | dura | MB | id en Drive | `.srt` |
+|---|---|---|---|---|
+| `derechodepeticion - U4 - CIERRE-v1.mp4` | 29:35 | 1139 | `1AZUcizWTl2GN7vGQX9L4fr32sF1fNXOC` | `1f3ZD5gQmKUkwbKXlPHDFDFtnp0WEKDe8` |
+| `derechodepeticion - U4 - CIERRE-v2.mp4` (ruido corregido) | 29:35 | 1141 | `1zFINR8EO4PsajF5c-d86yVyIjXDSlSZa` | `1JhtQZbV0GZQmAVh9-q_iBl2c6RENphiQ` |

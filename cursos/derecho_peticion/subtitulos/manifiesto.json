@@ -70,5 +70,22 @@
   "carpeta": "1KXrk6azeO_3KQhsvM2p8z8AVrTaaXmBX",
   "video_id": "1ryxSVw1DRsPGEm5QLtN-8wK9st40rXhP",
   "bytes": 579706719
+ },
+ {
+  "clave": "dpu4c",
+  "video": "D:/DAE MASTER/PRIORIDAD 03/CURSO DERECHO DE PETICION - VIDEOS PROFE/UNIDAD 4/CIERRE/05 EXPORTS/derechodepeticion - U4 - CIERRE-v1.mp4",
+  "nombre": "derechodepeticion - U4 - CIERRE-v1",
+  "carpeta": "1KXrk6azeO_3KQhsvM2p8z8AVrTaaXmBX",
+  "video_id": "1AZUcizWTl2GN7vGQX9L4fr32sF1fNXOC",
+  "bytes": 1194782664
+ },
+ {
+  "clave": "dpu4c_v2",
+  "video": "D:/DAE MASTER/PRIORIDAD 03/CURSO DERECHO DE PETICION - VIDEOS PROFE/UNIDAD 4/CIERRE/05 EXPORTS/derechodepeticion - U4 - CIERRE-v2.mp4",
+  "nombre": "derechodepeticion - U4 - CIERRE-v2",
+  "carpeta": "1KXrk6azeO_3KQhsvM2p8z8AVrTaaXmBX",
+  "video_id": "1zFINR8EO4PsajF5c-d86yVyIjXDSlSZa",
+  "bytes": 1196190583,
+  "nota": "el mismo .srt que dpu4c: la v2 solo cambia el ruido de las pausas"
  }
 ]

@@ -23,7 +23,7 @@ def w(*a):
 # ic_pieza no crea las carpetas de la pieza: ffmpeg falla al escribir el compuesto (código 4294967294, ENOENT) después
 # de la medida de loudnorm. Se crean acá.
 sys.path.insert(0, 'D:/DAE/_repo/cursos/derecho_peticion/profe')
-for _p in PLANES:
+for _p in (sys.argv[1:] or PLANES):   # tambien los planes que llegan por argumento (2 dic: el cierre de la U4 fallo por esto)
     _P = importlib.import_module(_p)
     for _s in ('01 VIDEO', '02 CARTONES', '05 EXPORTS', '10 TIMELINE SEBASTIAN'):
         os.makedirs(_P.R + '/' + _s, exist_ok=True)

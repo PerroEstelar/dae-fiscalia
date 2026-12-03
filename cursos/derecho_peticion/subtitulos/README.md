@@ -110,3 +110,23 @@ coinciden palabra por palabra en los tramos que entran. Segunda escucha de cuatr
   aporta»).
 - Formato validado y **lectura completa**. Copia en `05 EXPORTS` junto al video.
 
+## Cierre de la unidad 4 (2 dic 2026)
+
+`dpu4c`, mismo método (`D:\DAE\_tmp\dp_p\u4c\man_finales.json`, `stt_finales\`). 416 subtítulos; el mismo `.srt` va con la v1 y con
+la v2 (la v2 solo cambia el ruido de las pausas: los tiempos son los mismos). Segunda escucha de diez tramos (normal y al 75 %).
+
+- Fuera los tropiezos y el «eh» («co— contribuyen», «para cual— que cualquier», «arresto a la— hasta de seis meses», «para
+  información— para entrega de información», «accesi— accesible», «las alternativas, eh, intentadas», «establecer el derecho,
+  restablecer el derecho» → «restablecer el derecho»); «para fallar de diez días» (cifras de 1 a 10 en letras, como en el resto
+  del curso); «quién debe hacer qué, para quién y en cuánto tiempo» y la puntuación de dos oraciones que Scribe partió mal.
+- **«situación sobreviniente»**: la primera pasada oyó «sobreviviente»; las dos escuchas del tramo y el documento del curso dicen
+  «sobreviniente».
+- **«Utilizaba el instrumento institucional…»**: la primera pasada oyó «Utilizado»; las dos escuchas, «Utilizaba».
+- **«corrección de un dato personal en una de las bases»**: tres pasadas, tres cosas («bases», «fases», «frases»). Va «bases»
+  (de datos), la única que tiene sentido; se avisa.
+- **Quedan como se oyen (todas las escuchas iguales), y se avisan:** «tareas que podían quedar responsables» (quizá «sin
+  responsables»), «pueden requerir medidas completas» (quizá «concretas»), «el servidor debe canalizar responsables», «La unidad, la
+  dependencia competente, no plantea una prórroga automática», «esas síntesis no sustituyen» y «qué evidencias demuestra el
+  resultado».
+- Formato validado (numeración, tiempos crecientes, 1–2 renglones de hasta 42 caracteres, CRLF, sin BOM) y **lectura completa**.
+  Copia de cada `.srt` en `05 EXPORTS` junto al video.

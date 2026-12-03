@@ -408,5 +408,63 @@
    "\\bun hilo en la actuación[,:] qué falta",
    "un hilo en la actuación: qué falta"
   ]
+ ],
+ "dpu4c": [
+  [
+   "\\bcómo co-?\\s*-?\\s*contribuyen\\b",
+   "cómo contribuyen"
+  ],
+  [
+   "\\bpara cual\\S*\\s+que cualquier\\b",
+   "para que cualquier"
+  ],
+  [
+   "\\b[Uu]tilizado el instrumento institucional",
+   "Utilizaba el instrumento institucional"
+  ],
+  [
+   "\\bsobreviviente\\b",
+   "sobreviniente"
+  ],
+  [
+   "\\bejecutar la orden y establecer el derecho, restablecer el derecho",
+   "ejecutar la orden y restablecer el derecho"
+  ],
+  [
+   "\\barresto a la\\S*\\s+hasta de seis",
+   "arresto hasta de seis"
+  ],
+  [
+   "\\bpara información\\S*\\s+para entrega de información",
+   "para entrega de información"
+  ],
+  [
+   "\\baccesi-?\\s*-?\\s*accesible\\b",
+   "accesible"
+  ],
+  [
+   "\\blas alternativas,? eh,? intentadas",
+   "las alternativas intentadas"
+  ],
+  [
+   "\\bpara fallar de 10 días",
+   "para fallar de diez días"
+  ],
+  [
+   "\\bdato personal en una de las fases\\.",
+   "dato personal en una de las bases."
+  ],
+  [
+   "\\bdebe hacer qué\\. Para quién",
+   "debe hacer qué, para quién"
+  ],
+  [
+   "\\bjurisprudenciales estudiados,? típicos dentro de la acción de tutela,? relacionaron",
+   "jurisprudenciales estudiados, típicos dentro de la acción de tutela, relacionaron"
+  ],
+  [
+   "\\by documentos, se examinaba,? salvo",
+   "y documentos se examinaba, salvo"
+  ]
  ]
 }
