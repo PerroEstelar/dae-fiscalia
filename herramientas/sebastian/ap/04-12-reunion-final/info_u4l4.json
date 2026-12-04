@@ -1,0 +1,24 @@
+{
+ "ap-u4-l4-scorm12.zip": {
+  "cm": 6370,
+  "bytes": 9738793,
+  "sha": "3e4b5a541c937468f85be1d44af2c1bc2e591a0f6385ebaae02268a7647e4da9",
+  "antes": "2f065b11ba849aca1da32f0cedec15291b39e98e3fdb0aae1a37a28ca8805041",
+  "n": 1,
+  "cambios": [
+   [
+    "unidad-04/comun/ap-vistas.css",
+    "4c087cabea846edc"
+   ],
+   [
+    "unidad-04/comun/app.js",
+    "8d5738e13754accf"
+   ],
+   [
+    "unidad-04/leccion-04/index.html",
+    "da32e34a462a3703"
+   ]
+  ],
+  "salen": []
+ }
+}
