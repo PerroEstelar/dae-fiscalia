@@ -44,6 +44,10 @@ from base_gj_profe import armar, PROFE, CERRADO  # noqa: E402
 globals().update(armar('gj_curso_cierre', 'CURSO/CIERRE', 'Cierre del curso', 'GJ - CURSO - CIERRE',
                        'gerenciajudicial - CURSO - CIERRE', 'GJCC', [(5499, 8500), (8831, 8918, CERRADO), (8918, 10506), (10533, 10598, CERRADO), (10598, 13298), (13456, 13570, CERRADO), (13570, 14678), (14699, 14744, CERRADO), (14744, 14976), (15280, 15347, CERRADO), (15347, 16115), (16331, 16438, CERRADO), (16438, 17626), (17844, 17990, CERRADO), (17990, 24799), (25058, 25170, CERRADO), (25170, 25953), (26343, 26502, CERRADO), (26502, 29004), (29578, 29705, CERRADO), (29705, 30589), (30754, 30850, CERRADO), (30850, 32972), (33129, 33236, CERRADO), (33236, 38474), (39151, 39287, CERRADO), (39287, 39833), (39870, 39932, CERRADO), (39932, 42162)],
                        cruda='gj_curso_cierre_fuente.mp4'))
+# 4/12/2026, 15:45: el primer compuesto salió del recortado con huecos de tiempo (las partes traían el audio de la fuente
+# hasta el final y el concat sumó esas duraciones). Se rehízo el recortado y el compuesto va con otro nombre, para que
+# Resolve no reuse el clip viejo; la línea mala quedó como «GJ - CURSO - CIERRE (malo 4-12)».
+COMPUESTO = COMPUESTO.replace('_compuesto_v1', '_compuesto_v2')
 
 SUAVE = 3            # cuadros de mezcla en un corte sin cambio de plano
 
