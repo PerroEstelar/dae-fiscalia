@@ -1,5 +1,31 @@
 # Gerencia judicial · videos de profe
 
+## Cierre del curso (4 dic 2026) — entrega provisional
+
+Pedido de Sebastián (4 dic): llegó la grabación del cierre del curso; verificarla, quitar tropiezos y rótulos leídos,
+recortar al profe sobre el fondo de siempre, gráfica provisional, `.srt` y subirlo a VIDEOS FINALIZADOS.
+
+| pieza | entrega · id | `.srt` | largo | edición |
+|---|---|---|---|---|
+| Cierre del curso | `gerenciajudicial - CURSO - CIERRE-v1.mp4` · `1xxBaLRuy-wVnh-IhNlhqmvXzM9iDuFet` | `1Sq386-BGSvBaKGmEdoK6mT2Wv6KWCQbd` | 18:58,4 · 27.294 cuadros | 14 cortes (11 rótulos leídos y 3 arranques en falso); 14 tramos en plano cerrado; empieza en la segunda toma |
+
+- Mismo tratamiento que las nueve de abajo (fondo `FONDO 4 V2` al 85 % y x=1220, intro, cartón «Gerencia judicial» +
+  «Cierre del curso», rótulo de nombre, cartón de cierre y outro; cuerpo sin gráficos). 652.687.772 bytes, −16,2 LUFS,
+  pico −2,5 dBTP; 283 subtítulos con las correcciones `gjcc` de `../subtitulos/correcciones.json`. Verificado en Drive
+  byte a byte (`verificar_drive.py`: OK). Línea de Resolve: `GJ - CURSO - CIERRE`.
+- **Para revisar el contenido:** dice «permanencia mínima del 80 %» y el rótulo que lee dice «85 %». Hay que
+  confirmarlo contra la ficha.
+- **Lección: recortar en partes con audio deja huecos.** `recorta_cuadro` con `--desde` deja en cada parte el audio de
+  la fuente desde ese punto hasta el final (no corta con `-shortest`). Al pegar las partes con el demuxer concat y
+  `-c copy`, cada parte dura lo que dura su audio, y el recortado salió de 3518 s para 42.225 cuadros. La primera
+  entrega duró 54 min (78.314 cuadros) y se descartó antes de pasarla: sus archivos están en `_descartes` con el sufijo
+  `_MALO_4dic_` y la línea quedó como «GJ - CURSO - CIERRE (malo 4-12)». El arreglo (`lote/gjcc_arreglo.py`): partes
+  solo de video, pegarlas y poner el audio de la fuente al final; antes de componer, comprobar cuadros y duración
+  (42.225 cuadros, 1407,5 s). Resolve guarda la duración del clip por nombre, así que el compuesto nuevo va como
+  `_compuesto_v2` (`plan_gjcc.py`).
+- Archivos: `plan_gjcc.py` (los 14 cortes medidos, en su docstring), `lote/gjcc_rec.py` (recorte en cuatro partes) y
+  `lote/gjcc_arreglo.py`. Temporales en `D:\DAE\_tmp\gjcc\`.
+
 ## Bienvenida al curso e inicio y cierre de las unidades 1 a 4 (27 nov 2026) — entrega provisional
 
 Pedido de Sebastián (27 nov): procesar «de pe a pa», con gráfica provisional, los videos nuevos del profe hablando a
@@ -39,7 +65,7 @@ Total: 48,5 minutos, 699 subtítulos. Carpeta de Drive: VIDEOS FINALIZADOS
 
 ### Avisos para Sebastián
 
-- **No hay cierre del curso** en las grabaciones; el cierre de la U4 dice «Les espero en el video de cierre del curso».
+- **No había cierre del curso** en estas grabaciones (el cierre de la U4 lo anuncia); llegó aparte el 4 dic (ver arriba).
 - La **bienvenida dura 24:23** (la ficha pide hasta 8 min para el video de presentación): se entrega completa.
 - **Para revisar el contenido:** en la bienvenida (16:17) dice «Esta sensación es un problema de esfuerzo, es un problema
   de método» (falta el «no»; en el inicio de la U3 lo dice bien) y «discreción funcional» por «dirección funcional»
