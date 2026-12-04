@@ -13,4 +13,4 @@ En «Créditos del curso» (Presentación del curso y su PDF):
 6. El PDF lleva el mismo orden, en una columna.
 
 Origen: reunión final de Audiencias preliminares con Ana Salinas (4/12/2026, min 5:42–6:57) y pedidos de Sebastián del mismo día.
-Herramienta: `creditos_estandar.py <entrada.html> <salida.html>`. Aplicado en Audiencias preliminares (cm 6363) y Justicia restaurativa (cm 6414).
+Herramienta: `creditos_estandar.py <entrada.html> <salida.html>`. Aplicado en Audiencias preliminares (cm 6363), Justicia restaurativa (cm 6414) y Terminaciones anticipadas (cm 6454; colores de su paleta: --acentos "#C8E4DF,#91AFBD,#30605A").
