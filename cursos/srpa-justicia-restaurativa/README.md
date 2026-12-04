@@ -244,7 +244,7 @@ humanos, y no por `sr_pieza`/`plan_srpa.py`. E: no tiene espacio: el árbol est�
 - Simulación y cortes: `D:\DAE\_tmp\sr_ta\sr1c\sim\` y `corte_entra.jpg`, `corte_sale.jpg`,
   `e_cortes.jpg` (los dos cortes en la entrega).
 
-### Unidad 2: bienvenida y cierre — **en pausa**
+### Unidad 2: bienvenida y cierre — entregados el 3 dic (en pausa del 17 nov al 3 dic)
 
 Sebastián (17 nov): «lo más probable es que alguien más me va a enviar los videos con el fondo
 adecuado, pausemos esos». No se produjo nada. Lo que quedó medido, por si llegan iguales:
@@ -273,6 +273,30 @@ adecuado, pausemos esos». No se produjo nada. Lo que quedó medido, por si lleg
 - **Ventana pensada:** 1067×600 desde (0, 0), ×1,8, columna de 470.
 
 Transcripciones (Scribe) y medidas: `D:\DAE\_tmp\sr_ta\` (`u2p`, `u2a`, `u2b`).
+
+#### Entregados (3 dic 2026)
+
+No llegó otra grabación. Sebastián pidió hacerlas así, con gráfica provisional y solo a Drive (nada en el aula).
+
+- **Profe:** Manuel Enrique López Betancourt. Lo confirmó Sebastián; las fuentes escriben el apellido de tres formas y
+  él eligió «Betancourt». Rótulo: «Coautor del curso. Abogado especialista en Derecho Penal», del segundo 1 al 9,
+  con el nombre en dos renglones y `{'top': 820}`.
+- **Fondo:** el profe se recortó de la pared blanca con `herramientas/video/recorta_cuadro.py` (Robust Video Matting
+  sobre el cuadro entero; `--ahogo 0.25` contra el halo de la camisa) y va sobre `FONDO 4 V2`. El canto del tablero y
+  el texto azul noche de arriba ya no hicieron falta.
+- **Planes:** `profe/plan_sr2i.py` y `profe/plan_sr2c.py` (`ORIGINAL` = el recortado, `XY, VENTANA = (0, 0), (1920, 1080)`,
+  `MATRIZ_FUENTE = 'bt709'`). El cuerpo va sin gráficos.
+- **El cierre salió por ffmpeg:** el render de Resolve se quedó en 0 % («cuMemAlloc failed 801») y
+  `entrega_ffmpeg_sr.py` (copia del de Gerencia judicial, en `D:\DAE\_tmp\sr_u2\`) leyó la línea `SRPA - U2 - CIERRE` y
+  armó el MP4: 41.749 cuadros = línea, −16,0 LUFS, −2,9 dBTP.
+
+| pieza | entrega · id | `.srt` | largo |
+|---|---|---|---|
+| Inicio de la U2 | `srpa - U2 - INICIO-v2.mp4` · `1zKmw8fXz0jKarB6tp8I06vOwQJVojwsQ` | `10qFKWi56fXKoMh_ltp8RY46WH7sp8jx9` (68) | 5:34 |
+| Cierre de la U2 (A + B) | `srpa - U2 - CIERRE-v1.mp4` · `1RovgIfzD7XJRdXFLRQ5GUVGK-tX8zjzK` | `1KPcFBPFK1rIZ1mvUgeVpD379yy5OzDqd` (420) | 29:01 |
+
+Drive: `VIDEOS FINALIZADOS` › «unidad 2» (`1n7NLl9lAG_np_gnDb9SuoBvpyPE3DlrY`). La v1 del inicio, sin rótulo, quedó en
+`_anteriores`. Subtítulos: la corrección `sru2i` en `subtitulos/correcciones.json`; el cierre no lleva correcciones.
 
 ## Unidad 4: inicio y desarrollo (17 nov 2026)
 
