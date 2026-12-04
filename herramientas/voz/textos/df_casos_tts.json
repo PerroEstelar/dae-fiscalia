@@ -1,0 +1,37 @@
+[
+ {
+  "id": "U3-L5-AUDIO-01-Introduccion",
+  "titulo": "Introducción",
+  "texto": "La Corte Constitucional de Colombia, en la Sentencia SU-297 de 2023, amparó los derechos al debido proceso, al acceso a la administración de justicia y a la verdad de la madre de una víctima de desaparición forzada ocurrida en 1989 en Cali. Al analizar la actuación de la Fiscalía General de la Nación durante más de tres décadas, la Sala Plena identificó tres errores críticos de remisión y gestión procedimental.",
+  "tts": "La Corte Constitucional de Colombia, en la Sentencia ese u, doscientos noventa y siete, de dos mil veintitrés, amparó los derechos al debido proceso, al acceso a la administración de justicia y a la verdad de la madre de una víctima de desaparición forzada ocurrida en mil novecientos ochenta y nueve en Cali. Al analizar la actuación de la Fiscalía General de la Nación durante más de tres décadas, la Sala Plena identificó tres errores críticos de remisión y gestión procedimental.",
+  "palabras": 70
+ },
+ {
+  "id": "U3-L5-AUDIO-02-Territorialidad",
+  "titulo": "Territorialidad y cercanía con la víctima",
+  "texto": "La Fiscalía General de la Nación suprimió la Fiscalía 55 Especializada de Cali y reasignó el expediente a una fiscalía especializada en Bogotá. Este traslado impuso barreras geográficas e insuperables a la madre de la víctima para vigilar el proceso y aportar elementos probatorios.",
+  "tts": "La Fiscalía General de la Nación suprimió la Fiscalía cincuenta y cinco Especializada de Cali y reasignó el expediente a una fiscalía especializada en Bogotá. Este traslado impuso barreras geográficas e insuperables a la madre de la víctima para vigilar el proceso y aportar elementos probatorios.",
+  "palabras": 44
+ },
+ {
+  "id": "U3-L5-AUDIO-03-Inactividad",
+  "titulo": "Inactividad y respuestas meramente formales",
+  "texto": "El expediente permaneció inactivo durante más de 16 años tras ser suspendido formalmente sin agotar líneas de investigación. Tras su reapertura por insistencia de la víctima, las respuestas institucionales se limitaron a trámites burocráticos, como exigirle volverse a constituir en parte civil, trámite que ya había realizado años atrás.",
+  "tts": "El expediente permaneció inactivo durante más de dieciséis años tras ser suspendido formalmente sin agotar líneas de investigación. Tras su reapertura por insistencia de la víctima, las respuestas institucionales se limitaron a trámites burocráticos, como exigirle volverse a constituir en parte civil, trámite que ya había realizado años atrás.",
+  "palabras": 49
+ },
+ {
+  "id": "U3-L5-AUDIO-04-Fragmentacion",
+  "titulo": "Fragmentación y pérdida de continuidad",
+  "texto": "Las continuas reasignaciones de despacho y la falta de un canal de comunicación directo entre la sede central en Bogotá y la unidad territorial en Cali impidieron consolidar una hipótesis probatoria coherente y generaron una mora judicial injustificada de 34 años.",
+  "tts": "Las continuas reasignaciones de despacho y la falta de un canal de comunicación directo entre la sede central en Bogotá y la unidad territorial en Cali impidieron consolidar una hipótesis probatoria coherente y generaron una mora judicial injustificada de treinta y cuatro años.",
+  "palabras": 41
+ },
+ {
+  "id": "U3-L5-AUDIO-05-Cierre",
+  "titulo": "Cierre del caso",
+  "texto": "La Sentencia SU-297 de 2023 establece que las decisiones administrativas de reasignación o cambio de radicación de un expediente no pueden vulnerar la debida diligencia ni trasladar la carga de la investigación a las víctimas. Todo traslado de carpeta entre seccionales o hacia el nivel central debe preservar la integridad de la memoria probatoria, mantener canales informativos directos y accesibles con los familiares y evitar que la investigación se paralice, para respetar el plazo razonable.",
+  "tts": "La Sentencia ese u, doscientos noventa y siete, de dos mil veintitrés establece que las decisiones administrativas de reasignación o cambio de radicación de un expediente no pueden vulnerar la debida diligencia ni trasladar la carga de la investigación a las víctimas. Todo traslado de carpeta entre seccionales o hacia el nivel central debe preservar la integridad de la memoria probatoria, mantener canales informativos directos y accesibles con los familiares y evitar que la investigación se paralice, para respetar el plazo razonable.",
+  "palabras": 75
+ }
+]
