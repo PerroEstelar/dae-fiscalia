@@ -54,3 +54,18 @@ criterio: `herramientas/subtitulos/README.md`.
 - **U5 retroalimentación** (`dfu5r`): Fuera el tropiezo «cor—»; «la adopción correcta» → «la opción correcta» e «indicios especulatorios» → «indicios exculpatorios» (Scribe). Aquí el profe dice «teoría del caso invulnerable», lo que confirma la lectura del cierre de la U5.
 - **U5 cierre** (`dfu5c`): «una teoría del caso vulnerable» → «invulnerable»: Scribe escribió «vulnerable», que dice lo contrario de la frase; la palabra dura 1,1 s, lo que da para «invulnerable». Es una lectura, no una certeza.
 - **Cierre del curso** (`dfcc`): El profe dice «sentencia SU dos setenta y nueve de 2023»: va «SU-297 de 2023», la que cita el documento del curso y la que él mismo nombra en la unidad 3. Dice «alerta roja» una vez: va «Alerta Rosa». «evitar un expediente sin junta, que este mínimo técnico» → «remitir un expediente sin adjuntar este mínimo técnico» (lectura de lo que Scribe oyó mal; los tiempos de cada palabra dan para eso). Fuera los tropiezos «re—», «paral-», «valola—», «actividad la—», «neutralizón,», «alertar a» y «una»; «tras papeleo» → «traspapeleo»; «Registro Nacional de Desaparición, vinculado a SIDD» → «Registro Nacional de Desaparecidos vinculado a SIRDEC»; «personas ausente» → «ausentes»; «profundamente, corazón» → «profundamente, de corazón». Dice «en nombre de la Universidad Nacional de Colombia»: va como lo dice.
+
+## 16 situaciones (5 dic 2026)
+
+| video (nombre en Drive) | subtítulos | dura | id del `.srt` en Drive |
+|---|---|---|---|
+| `PRIO 3 - 16 SITUACIONES - SITUACION C EL PLAZO DE 24 HORAS - v3` | 33 | 2:28 | `1ZU6oZMMKKttmMO8XQ-_5DLZTeI3x0a7F` |
+
+Carpeta de Drive: 16 SITUACIONES › VIDEOS (`1sH-0o0f7D6BytbncbkgDvHpykySLqjQe`), al lado del video; copia junto al video en
+`05 EXPORTS`. Clave `sitc_v3` en el manifiesto. Scribe sobre el MP4 entregado (`D:\DAE\_tmp\subs\df_sit\`), voz sintética: ni una
+palabra mal oída. Las reglas de `correcciones.json` (`sitc_v3`) solo devuelven la escritura del texto aprobado: «14:30
+horas» y «(16:30 horas)» (Scribe pone «h»), «$150.000.000 de pesos», ««cobros de deudas»» y las comas donde Scribe cortó
+la oración («motocicleta, lo obligaron», «a Fernando, exige», «la vida, aporta»). Cotejo con script contra c01–c09 de
+`16 SITUACIONES/SIT_C_fuente.md`: el texto del `.srt` es idéntico, palabra por palabra y signo por signo.
+
+Las otras situaciones en video (A, B, D, E y G) no tienen `.srt` todavía.

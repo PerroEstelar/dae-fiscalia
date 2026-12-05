@@ -450,5 +450,39 @@
    "\\bLos felicito profundamente, corazón,",
    "Los felicito profundamente, de corazón,"
   ]
+ ],
+ "sitc_v3": [
+  [
+   "\\b14:30 h,",
+   "14:30 horas,"
+  ],
+  [
+   "(?<=motocicleta)\\. Lo obligaron\\b",
+   ", lo obligaron"
+  ],
+  [
+   "\\binterceptación, 16:30 h,",
+   "interceptación (16:30 horas),"
+  ],
+  [
+   "(?<=en su poder a Fernando)\\. Exige\\b",
+   ", exige"
+  ],
+  [
+   "\\b150 millones de pesos\\b",
+   "$150.000.000 de pesos"
+  ],
+  [
+   "(?<=respetarle la vida)\\. Aporta\\b",
+   ", aporta"
+  ],
+  [
+   "(?<=presuntos )cobros\\b",
+   "«cobros"
+  ],
+  [
+   "(?<=cobros de )deudas\\b",
+   "deudas»"
+  ]
  ]
 }
