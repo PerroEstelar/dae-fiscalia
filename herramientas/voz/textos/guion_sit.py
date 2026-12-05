@@ -294,16 +294,34 @@ BLOQUES['C'] = [
   'Bloque Central Renacer.',
   MOVIMIENTO),
 
- ('c07_el_analista', 'Carlos',
-  'Al recibir el reporte, el analista de denuncias duda si ingresar la '
-  'noticia criminal bajo el delito de Desaparición Forzada (Art. 165 C.P.) '
-  'o remitiendo inmediatamente la carpeta al grupo GAULA por el delito de '
-  'Secuestro Extorsivo (Art. 169 C.P.)',
-  'Al recibir el reporte, el analista de denuncias duda si ingresar la '
-  'noticia criminal bajo el delito de Desaparición Forzada, artículo ciento '
-  'sesenta y cinco del Código Penal, o remitiendo inmediatamente la carpeta '
-  'al grupo Gaula por el delito de Secuestro Extorsivo, artículo ciento '
-  'sesenta y nueve del Código Penal.',
+ # 4 dic 2026 · v3. La Fiscalia aprobo otro cierre para la C y Sebastian lo
+ # mando tal cual: el analista que DUDA entre desaparicion forzada (Art. 165)
+ # y secuestro extorsivo (Art. 169) sale, y entra el servidor que identifica
+ # elementos de secuestro extorsivo pero advierte que el caso pide una
+ # valoracion integral, la busqueda inmediata y la articulacion. c01 a c06
+ # no cambian ni una palabra. El cierre viejo quedo en el docstring de
+ # escenas_sit_c.py y en SIT_C_fuente.md.
+ ('c07_el_servidor', 'Carlos',
+  'Al recibir el reporte, el servidor responsable de la atención y gestión '
+  'de la denuncia identifica elementos que podrían corresponder a un '
+  'secuestro extorsivo, particularmente por la exigencia económica '
+  'realizada a la esposa de Fernando.',
+  None,
+  CARTON),
+
+ ('c08_valoracion_integral', 'Carlos',
+  'Sin embargo, también advierte que las circunstancias de la '
+  'interceptación, la privación de la libertad y el desconocimiento del '
+  'paradero de la víctima requieren una valoración integral.',
+  None,
+  CARTON),
+
+ ('c09_la_busqueda', 'Carlos',
+  'Por ello, surge la necesidad de garantizar la activación inmediata de los '
+  'mecanismos de búsqueda, documentar adecuadamente la información y '
+  'promover la articulación con las dependencias competentes para orientar '
+  'la investigación y establecer la calificación jurídica correspondiente.',
+  None,
   CARTON),
 ]
 

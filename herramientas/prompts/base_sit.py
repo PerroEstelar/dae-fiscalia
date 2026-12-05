@@ -113,6 +113,23 @@ CUERPO.update({
               'about sixty beside a plain grey hand cart, a man of about '
               'forty in a plain grey shirt, and a woman of about thirty-five '
               'in a plain grey blouse with a plain cloth bag'),
+ # 4 dic 2026 · C v3: el cierre nuevo de la C. El servidor NO decide mal ni
+ # duda: identifica, advierte y activa. Por eso lleva rostro, a diferencia
+ # de los servidores de la A, B, D, E e I. Va en gris: es la institucion.
+ 'servidoratencion': ('THE SERVANT IN CHARGE OF RECEIVING THE REPORT, a '
+                      'mestizo Colombian man of about forty, medium build, '
+                      'short neatly combed dark hair, clean-shaven, plain '
+                      'thin dark-rimmed rectangular glasses, in a plain light '
+                      'grey long-sleeved shirt with the cuffs buttoned, a '
+                      'plain dark grey tie and plain mid-grey trousers, no '
+                      'marking of any kind on the clothing and nothing '
+                      'hanging from his neck'),
+ 'colegas': ('TWO COLLEAGUES FROM ANOTHER OFFICE: a woman of about '
+             'thirty-five with dark hair in a low ponytail, in a plain '
+             'mid-grey blazer over a plain light grey blouse, and a man of '
+             'about fifty, greying at the temples, in a plain dark grey '
+             'jacket over a plain light grey shirt; no marking of any kind '
+             'on their clothing'),
  'investigador': ('THE CRIMINAL INVESTIGATOR, a man of about forty, solid '
                   'build, close-cropped dark hair, in a plain dark grey zip '
                   'jacket over a plain light grey shirt and plain grey '
@@ -142,6 +159,11 @@ VIDA.update({
              'Esperanza and walks it as if he owned it.'),
  'testigos': ('They have kept a stall or a doorway on this stretch of road '
               'for years.'),
+ 'servidoratencion': ('He has received reports at the same desk for years '
+                      'and reads every page to the end before he picks up '
+                      'the phone.'),
+ 'colegas': ('They work two doors down the same corridor and are used to '
+             'being brought a folder in the middle of the afternoon.'),
  'investigador': ('He writes everything down in the order it happened and '
                   'nothing more.'),
 })

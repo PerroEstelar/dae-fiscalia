@@ -63,8 +63,12 @@ CRUDOS = os.path.join(TMP, 'det', 'crudos')
 #   el gesto es lento de por si).
 #   G r03: igual, una mano rosada asoma arriba a la izquierda desde el ~64.
 #   Se usan 0-59 (60 -> 72).
+#   C r10 (v3, 4 dic): el subrayado queda hecho hacia el cuadro 60; desde el
+#   ~66 Kling corre el encuadre (el papel se desliza a la izquierda). Se usan
+#   0-64 (65 -> 90).
 CORTE = {'SIT_B_r05_el_telefono_boca_abajo_det': 65,
-         'SIT_G_r03_la_mano_en_el_marco_det': 60}
+         'SIT_G_r03_la_mano_en_el_marco_det': 60,
+         'SIT_C_r10_el_subrayado_det': 65}
 FPS = '24000/1001'
 W, Hh = 1920, 1080
 

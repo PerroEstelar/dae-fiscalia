@@ -74,6 +74,12 @@ TOPE_RENGLONES = 3
 
 SALIDA = r'D:\DAE\_tmp\sit\cartones_sit.json'
 
+# 4 dic 2026 · C v3: los cartones de la v3 llevan su propio nombre. Si se
+# quemaran con el de la v2 (SIT_C_p06...), la linea v2 -que Sebastian ajusto a
+# mano y es canon- pasaria a mostrar los textos nuevos, y el pool de Resolve
+# guarda en cache la duracion vieja.
+SUFIJO = {'C': '_v3'}
+
 # (bloque, trozo VERBATIM tal como esta en el bloque). Los trozos de un mismo
 # bloque, en orden, son un relevo.
 ELEGIDOS = {
@@ -119,10 +125,20 @@ ELEGIDOS = {
    'vestía la víctima como prueba de supervivencia'),
   ('c05_la_exigencia', 'y fija un plazo de 24 horas para la entrega del '
    'dinero en un punto rural.'),
-  ('c07_el_analista', 'el analista de denuncias duda si ingresar la noticia '
-   'criminal bajo el delito de Desaparición Forzada (Art. 165 C.P.)'),
-  ('c07_el_analista', 'o remitiendo inmediatamente la carpeta al grupo '
-   'GAULA por el delito de Secuestro Extorsivo (Art. 169 C.P.)'),
+  # 4 dic 2026 · v3: el cierre aprobado. Sin carton sobre «Al recibir el
+  # reporte, el servidor responsable...»: es su presentacion (r10).
+  ('c07_el_servidor', 'identifica elementos que podrían corresponder a un '
+   'secuestro extorsivo'),
+  # el relevo corto «requieren una valoracion integral.» quedaba en 51
+  # cuadros (piso 60): el corte va en «y el desconocimiento».
+  ('c08_valoracion_integral', 'las circunstancias de la interceptación, la '
+   'privación de la libertad'),
+  ('c08_valoracion_integral', 'y el desconocimiento del paradero de la '
+   'víctima requieren una valoración integral.'),
+  ('c09_la_busqueda', 'garantizar la activación inmediata de los mecanismos '
+   'de búsqueda, documentar adecuadamente la información'),
+  ('c09_la_busqueda', 'y promover la articulación con las dependencias '
+   'competentes'),
  ],
  'D': [
   ('d02_la_tormenta', 'Manuel Antonio salió a las 16:00 horas desde el '
@@ -254,7 +270,7 @@ def calcula(letra):
         p['cuadros'] = fin - p['ini']
         p['densidad'] = round(len(p['frase']) / (p['cuadros'] / FPS), 1)
     for n, p in enumerate(piezas, 1):
-        p['archivo'] = 'SIT_%s_p%02d_carton.mov' % (letra, n)
+        p['archivo'] = 'SIT_%s%s_p%02d_carton.mov' % (letra, SUFIJO.get(letra, ''), n)
     return piezas
 
 

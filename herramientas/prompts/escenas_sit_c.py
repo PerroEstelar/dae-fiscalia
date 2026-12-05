@@ -1,21 +1,42 @@
 # -*- coding: utf-8 -*-
-r"""SITUACION C «El plazo de 24 horas» · once ranuras · pieza 3000 cuadros.
+r"""SITUACION C «El plazo de 24 horas» · v3 (4 dic 2026).
 
 CINCO ESCENAS
     1. el almacen de insumos (r01)
     2. el trayecto por la periferia y la interceptacion en silueta (r02-r05)
     3. la casa: la esposa y la llamada de las 16:30 (r06-r08)
     4. el pueblo: los rumores (r09)
-    5. el escritorio del analista: las dos carpetas (r10-r11)
+    5. la oficina de atencion de denuncias: el servidor (r10 en adelante)
 
-LA PIEZA ES UNA DUDA, Y LA IMAGEN NO LA RESUELVE
-    La situacion termina en un analista que no sabe si es desaparicion forzada
-    o secuestro extorsivo. Por eso el cierre es DOS CARPETAS iguales, una al
-    lado de la otra, y una mano entre ellas: ninguna esta encima de la otra,
-    ninguna tiene color. La respuesta es del participante.
+POR QUE HAY UNA v3
+    La Fiscalia aprobo otro cierre para la C (lo mando Sebastian el 4 dic
+    2026). La v2 era verbatim del documento «16 situaciones» del Drive, que
+    terminaba en un analista que DUDA entre desaparicion forzada (Art. 165) y
+    secuestro extorsivo (Art. 169), y la imagen lo contaba con dos carpetas
+    grises iguales y una mano entre ellas, sin rostro. El texto aprobado ya no
+    dice eso: el servidor responsable de la atencion y gestion de la denuncia
+    IDENTIFICA elementos de secuestro extorsivo, ADVIERTE que la
+    interceptacion, la privacion de la libertad y el paradero desconocido
+    piden una valoracion integral, y de ahi la busqueda inmediata, la
+    documentacion y la articulacion con las dependencias competentes.
 
-    El analista no lleva cara por lo mismo: una cara que duda empuja hacia un
-    lado.
+    r01 a r09 no cambian: el texto de c01 a c06 es el mismo palabra por
+    palabra, y las placas, los detalles, el movimiento y los cartones de esa
+    parte se quedan. Sale todo lo del analista (r10 dos carpetas, r11 el
+    analista de espaldas, el detalle de la mano entre carpetas y los dos
+    cartones de los articulos).
+
+EL SERVIDOR LLEVA ROSTRO, Y POR QUE
+    La regla de la serie era que una decision equivocada -o una duda que
+    empuja la respuesta- no cae sobre un rostro. Este servidor no decide mal
+    ni duda: identifica, advierte y activa. Va con cara, atento y sereno, sin
+    sonrisa y sin drama, y en gris como toda la institucion. Su primera placa
+    (r10) va sin carton encima, como la presentacion de cada protagonista.
+
+COMPONER CONTRA EL CARTON
+    Casi todo el cierre va con carton (texto a la izquierda, x 13-77 %, y
+    41-60 %): el servidor y lo que hace van en la MITAD DERECHA del cuadro,
+    la izquierda es pared o ventana en penumbra.
 
 EL DETALLE DE LAS PRENDAS
     El hombre de la llamada describe la ropa de Fernando como prueba de
@@ -153,49 +174,97 @@ Plain painted walls, a plain metal shutter half down. Ordinary daylight from
 one dominant direction lays a bright plane across the street.
 ''')
 
-R[10] = (289, 'dia', ('analistadenuncias',), False, False, False, '''
-Close shot looking down at a plain office desk, the camera level and slightly
-above.
+R[10] = (223, 'dia', ('servidoratencion',), False, False, False, '''
+Medium shot of a small plain office for receiving reports in a Colombian
+municipal building, the camera at seated eye level and perfectly level.
 
-TWO PLAIN GREY CARDBOARD FOLDERS lie side by side on the desk, the SAME size,
-the same grey, neither on top of the other, a hand's width apart. Each has a
-single short flat grey bar on its cover where a label would be, with no
-readable character.
+%(servidoratencion)s sits at a plain grey desk in the RIGHT HALF of the
+frame, reading a short stack of plain printed pages that he holds in both
+hands, a plain pen held between two fingers of his right hand. He is
+ATTENTIVE AND STEADY: eyes down on the page, brow slightly drawn, reading it
+to the end. His mouth is closed.
 
-A man's RIGHT HAND rests on the desk exactly between them, fingers together,
-the fingertips just touching the edge of the left folder. Only the hand and
-forearm in a plain light grey sleeve are in the picture: NO FACE.
+On the desk: a plain desk phone, a plain monitor seen from the side, a plain
+grey folder. The LEFT HALF of the frame is a plain wall and the edge of a
+plain metal filing cabinet in soft shadow, with nothing in it that draws the
+eye.
 
-Ordinary daylight from a window out of frame lays an even plane across the
-desk.
-
-What the camera asserts: two equal options, and the decision has not been
-made.
+Ordinary daylight from a window out of frame on the right, one dominant
+direction.
 ''')
 
-R[11] = (231, 'contraluz', ('analistadenuncias',), False, False, False, '''
-Medium-wide shot of a small plain office, the camera behind a man seated at a
-desk and slightly to one side, at his seated eye level and perfectly level.
+R[11] = (124, 'dia', ('servidoratencion',), False, False, False, '''
+Close shot of %(servidoratencion)s, head and shoulders, the camera at his eye
+level and perfectly level, his head in the RIGHT HALF of the frame.
 
-He is seen ONLY FROM BEHIND: the back of his head and shoulders in a plain
-light grey shirt, no face visible. On the desk in front of him, the two plain
-grey folders side by side, a plain desk phone and a plain monitor showing a
-flat grey rectangle.
+He has just lifted his eyes from the page he holds low in his hand:
+CONCENTRATED, weighing what he has read, lips closed, his gaze level and
+directed toward the left edge of the frame, past the camera, never into it.
 
-The window beyond the desk is the only bright thing in the frame; the man and
-the desk read mostly as silhouette and edge.
+Behind him, the plain office wall in soft light, out of focus as a flat
+painted plane. Ordinary daylight from one dominant direction lays one clean
+light side on his face.
+''')
+
+R[12] = (292, 'dia', ('servidoratencion',), False, False, False, '''
+Medium-wide shot of the same small office, the camera at standing eye level
+and perfectly level.
+
+%(servidoratencion)s stands at his desk in the RIGHT HALF of the frame,
+leaning slightly forward with both hands resting flat on the desk, looking
+down over FOUR plain printed pages laid side by side in one row in front of
+him, taking all of them in together. He is DELIBERATE AND CALM. The pages
+carry only plain flat grey bars.
+
+The LEFT part of the frame: a plain window with a simple metal frame and
+plain glass, its light falling across the floor; nothing else.
+
+Ordinary daylight from that window, one dominant direction.
+''')
+
+R[13] = (139, 'dia', ('servidoratencion',), False, False, False, '''
+Medium shot of %(servidoratencion)s seated at his plain grey desk in the
+RIGHT HALF of the frame, the camera at seated eye level and perfectly level.
+
+He holds the receiver of the plain desk phone to his ear with his left hand
+while the fingers of his right hand rest on the keyboard in front of the
+plain monitor. He is SPEAKING, mid-sentence, focused and unhurried, his eyes
+on the monitor. A plain grey folder lies open beside the keyboard.
+
+The LEFT HALF of the frame is the plain office wall in soft shadow.
+Ordinary daylight from a window out of frame on the right, one dominant
+direction.
+''')
+
+R[14] = (294, 'dia', ('servidoratencion', 'colegas'), False, False, False, '''
+Wide shot of a plain meeting room in the same building, the camera at
+standing eye level and perfectly level, the people SMALL in the frame.
+
+ALL THREE PEOPLE ARE GROUPED IN THE RIGHT THIRD OF THE FRAME, around the far
+end of a plain grey table: %(servidoratencion)s stands and sets an open plain
+grey folder down on the table in front of %(colegas)s, who are seated: the
+woman already has one hand on the top page and is reading it, the man leans
+in toward the folder. They are WORKING TOGETHER: professional, engaged,
+nobody smiling broadly and nobody looking at the camera.
+
+The LEFT TWO THIRDS of the frame hold no person: the near, empty end of the
+table, a plain wall and a plain window with a simple metal frame. Ordinary
+daylight from that window, one dominant direction, lays a light plane across
+the floor and the wall.
 ''')
 
 NOMBRE = {1: 'el_almacen', 2: 'la_periferia', 3: 'fernando_al_volante',
           4: 'dos_siluetas', 5: 'el_camion_cerrado', 6: 'la_esposa',
           7: 'la_llamada', 8: 'el_punto_rural', 9: 'los_rumores',
-          10: 'dos_carpetas', 11: 'el_analista'}
+          10: 'el_servidor_lee', 11: 'el_servidor_pp',
+          12: 'la_valoracion_integral', 13: 'la_activacion',
+          14: 'la_articulacion'}
 
-CON_PERSONA = {1, 2, 3, 4, 6, 7, 9, 10, 11}
+CON_PERSONA = {1, 2, 3, 4, 6, 7, 9, 10, 11, 12, 13, 14}
 SILUETAS = {4}
-CARTONES = {7, 10}
+CARTONES = {7, 11, 12, 13, 14}
 TOPE_SIN_GENTE = 3
-TOTAL = 3000 - (182 + 119 + 48 + 119 + 182)
+TOTAL = 3552 - (182 + 119 + 48 + 119 + 182)
 
 DET = {
  (1, 'el_saco_en_el_mostrador'): dict(cuadros=90, entra=80, registro='dia',
@@ -207,11 +276,13 @@ DET = {
      escena='Extreme close shot of a woman\'s hand gripping a plain phone '
             'against her ear, knuckles and fingers visible.',
      gesto='The fingers tighten on the phone; nothing else moves.'),
- (10, 'la_mano_entre_carpetas'): dict(cuadros=96, entra=100, registro='dia',
-     escena='Close shot of fingertips resting on the edge of a plain grey '
-            'folder lying beside an identical second folder.',
-     gesto='The fingertips draw the folder a centimetre closer and stop, '
-           'still touching it.'),
+ (10, 'el_subrayado'): dict(cuadros=90, entra=133, registro='dia',
+     escena='Close shot of a man\'s right hand in a plain light grey cuff '
+            'holding a plain pen, its tip resting on a plain printed page '
+            'that lies on a plain grey desk; the lines on the page are plain '
+            'flat grey bars with no readable character.',
+     gesto='The pen draws one short straight line under one grey bar and '
+           'lifts off the page.'),
 }
 
 BROLL = {
