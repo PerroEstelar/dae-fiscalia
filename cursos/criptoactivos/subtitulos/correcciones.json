@@ -1,0 +1,72 @@
+{
+ "_todos": [
+  [
+   "\"(hash|token)\"",
+   "\\1"
+  ],
+  [
+   "\\b([Ll])a fiscalía\\b",
+   "\\1a Fiscalía"
+  ],
+  [
+   "\\bFiscalía [Gg]eneral de la [Nn]ación\\b",
+   "Fiscalía General de la Nación"
+  ],
+  [
+   "\\bJeffrin\\b",
+   "Yefrin"
+  ],
+  [
+   "\\bSP ?3168 del? 2017\\b",
+   "SP3168 de 2017"
+  ],
+  [
+   "(?<!\\S)\"(?=\\S)",
+   "«"
+  ],
+  [
+   "(?<=\\S)\"(?=[\\s.,;:?!]|$)",
+   "»"
+  ],
+  [
+   "\\bvídeo\\b",
+   "video"
+  ]
+ ],
+ "_despues": [
+  [
+   "\\bley (\\d{3,})",
+   "Ley \\1"
+  ],
+  [
+   "\\bdecreto (\\d{3,})",
+   "Decreto \\1"
+  ],
+  [
+   "\\bresolución (\\d{3,})",
+   "Resolución \\1"
+  ],
+  [
+   "\\b(SU|T|C)[- ]?(\\d{3})\\b",
+   "\\1-\\2"
+  ],
+  [
+   "\\bdirectiva (\\d{3})",
+   "Directiva \\1"
+  ],
+  [
+   "(\\d)\\s?%",
+   "\\1 %"
+  ]
+ ],
+ "cru2i": [
+  [
+   "\\bInvestigación de Uso Ilícito de Criptoactivos\\b",
+   "Investigación de uso ilícito de criptoactivos"
+  ],
+  [
+   "\\bEcosistema Tecnológico y Trazabilidad Patrimonial\\b",
+   "Ecosistema tecnológico y trazabilidad patrimonial"
+  ]
+ ]
+}

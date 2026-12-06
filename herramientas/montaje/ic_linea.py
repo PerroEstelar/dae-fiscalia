@@ -11,6 +11,10 @@ Es `te_linea.py` con el plan `plan_ic` (el esqueleto de `srpa_linea.py`):
 - V3: los motion graphics;
 - V4: los lower thirds;
 - A1: el audio.
+
+`SIN_TITULO` en el plan (Criptoactivos, 6 dic 2026: los videos que el profe editó con su propio cartón de
+presentación): sin cartón de título ni de cierre; el clip entra en el 194, pegado al intro (el plan trae
+`CLIP0 = 194`), y el outro va pegado al final del clip.
 """
 import os
 import sys
@@ -62,7 +66,8 @@ def archivo(clave, tipo):
 
 
 def importar():
-    lotes = {'01 VIDEO': [P.COMPUESTO], '02 CARTONES': [P.TITULO], '09 MOTION GRAPHICS': []}
+    lotes = {'01 VIDEO': [P.COMPUESTO], '02 CARTONES': [] if getattr(P, 'SIN_TITULO', False) else [P.TITULO],
+             '09 MOTION GRAPHICS': []}
     for clave, tipo, *_ in P.ITEMS:
         lotes['09 MOTION GRAPHICS' if tipo.startswith('mg') else '02 CARTONES'].append(archivo(clave, tipo))
     pool = {}
@@ -113,13 +118,19 @@ def construir():
     tl.SetTrackName('audio', 1, 'VIDEO')
     poner(tl, intro, 1, 0, tipo=1, src_fin=INTRO_DUR)
     poner(tl, intro, 1, 0, tipo=2, src_fin=INTRO_DUR)
-    poner(tl, pool[P.TITULO], 2, TIT_INI, tipo=1)
+    sin_tit = getattr(P, 'SIN_TITULO', False)
+    if sin_tit and P.CLIP0 != INTRO_DUR:
+        raise SystemExit('SIN_TITULO pide CLIP0 = %d (es %d)' % (INTRO_DUR, P.CLIP0))
+    if not sin_tit:
+        poner(tl, pool[P.TITULO], 2, TIT_INI, tipo=1)
     clip = poner(tl, pool[P.COMPUESTO], 1, P.CLIP0, tipo=1)
     poner(tl, pool[P.COMPUESTO], 1, P.CLIP0, tipo=2)
     fin = clip.GetEnd() - tl.GetStartFrame()
-    poner(tl, pool[P.TITULO], 1, fin, tipo=1)
-    poner(tl, intro, 1, fin + TIT_DUR, tipo=1, src_fin=INTRO_DUR)
-    poner(tl, intro, 1, fin + TIT_DUR, tipo=2, src_fin=INTRO_DUR)
+    if not sin_tit:
+        poner(tl, pool[P.TITULO], 1, fin, tipo=1)
+        fin += TIT_DUR
+    poner(tl, intro, 1, fin, tipo=1, src_fin=INTRO_DUR)
+    poner(tl, intro, 1, fin, tipo=2, src_fin=INTRO_DUR)
     for clave, tipo, t0, t1, _c in P.ITEMS:
         poner(tl, pool[archivo(clave, tipo)], PISTA[tipo], P.cuadro(t0), tipo=1)
     return revisar()

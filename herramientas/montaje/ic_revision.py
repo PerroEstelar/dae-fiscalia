@@ -21,6 +21,10 @@ clip = float(subprocess.run([FB + '/ffprobe.exe', '-v', 'error', '-show_entries'
 fin = P.CLIP0 + int(round(clip * P.FPS))
 marcas = [('intro', 100), ('titulo', 300)] + [(c, (P.cuadro(a) + P.cuadro(b)) // 2 if t == 'carton' else P.cuadro(b) - 20) for c, t, a, b, _ in P.ITEMS]
 marcas += [('cierre', fin + 30), ('cierre', fin + 120), ('cierre', fin + 200), ('outro', fin + 275), ('outro', fin + 365), ('outro', fin + 395)]
+if getattr(P, 'SIN_TITULO', False):      # sin cartones nuestros: el clip pegado al intro y al outro (ver ic_linea)
+    marcas = [('intro', 100), ('intro', 190), ('clip', P.CLIP0 + 5), ('clip', P.CLIP0 + 150)]
+    marcas += [(c, (P.cuadro(a) + P.cuadro(b)) // 2 if t == 'carton' else P.cuadro(b) - 20) for c, t, a, b, _ in P.ITEMS]
+    marcas += [('clip', fin - 120), ('clip', fin - 5), ('outro', fin + 5), ('outro', fin + 90), ('outro', fin + 180)]
 os.makedirs(P.TMP + '/rev', exist_ok=True)
 col = 6; out = Image.new('RGB', (480 * col, 300 * ((len(marcas) + col - 1) // col)), 'black'); d = ImageDraw.Draw(out)
 for i, (nm, fr) in enumerate(marcas):
