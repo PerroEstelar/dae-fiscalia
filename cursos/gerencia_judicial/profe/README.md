@@ -1,5 +1,60 @@
 # Gerencia judicial · videos de profe
 
+## Bienvenida al curso v2 (5 dic 2026) — los ajustes de la revisión
+
+La DAE mandó 14 observaciones sobre la bienvenida v1 (pantallazo de Sebastián, 5 dic). Sebastián: «lo que sea
+corregible hagámoslo, así requiera clonación en ElevenLabs, edición o apoyar con texto en pantalla». La v2 corrige
+las 14 y tres cosas más que no estaban en la lista. El detalle, punto por punto, está en `v2/edl_gjci2.py`.
+
+| pieza | entrega · id | `.srt` | largo |
+|---|---|---|---|
+| Bienvenida al curso v2 | `gerenciajudicial - CURSO - INICIO-v2.mp4` · `16cWrVk-h4sF_7ji_3qfSuI5iSYNCpLbF` | `1VpdTF0CZ3Rfrs8uainEGfdA3l9_erVvP` (379) | 24:22,9 · 35.075 cuadros |
+
+- **Cómo se armó.** `v2/gjci2_editar.py` arma una **fuente editada** (`01 VIDEO/gj_curso_inicio_edit_v2.mp4`, 42.865
+  cuadros a 30 c/s) con la lista de piezas de `v2/edl_gjci2.py`. Cada pieza sale de su archivo: la grabación, los
+  recortados del inicio de la U3 y de la U4, o un cartón a pantalla completa. Después `plan_gjci2.py` la compone como
+  siempre: sus tramos son contiguos y solo dicen la ventana (entero o cerrado). Se lanzó con `v2/gjci2_lanzar.py`.
+- **Correcciones con la propia voz del profe:**
+  - cortes nuevos: «entraremos», «dese», «la fiscalí», «para las conversaciones», «sis», «experie» y «donde»;
+  - «despacho **u** oficina»: la vocal sale de «un lado u otro»;
+  - «**dirección** funcional»: sale de «los límites de la dirección funcional», estirada con rubberband al largo de
+    «discreción funcional»;
+  - «La tercera unidad» entra antes de «Gestión de servicios…»;
+  - «Esta sensación **no** es un problema de esfuerzo» sale del inicio de la U3;
+  - el párrafo «Ningún despacho… no pueden entregarse» sale del inicio de la U4 (allí dice «depende de que la
+    policía judicial…»).
+- **Voz clonada** (Sebastián eligió el clon del profe, 5 dic): la misión literal y la competencia general literal, en
+  cartones a pantalla completa (no se ve la boca).
+  - Las fuentes de los textos: la misión, del Portafolio de Servicios 2025 de la FGN, pág. 4; la competencia, de
+    «07_09_2026 Definitivo DISEÑO CURSO_GERENCIA JUDICIAL».
+  - El clon es un Instant Voice Clone en la cuenta de ElevenLabs de Sebastián, hecho con 10 tramos de la propia
+    bienvenida (`v2/gjci2_voz.py`).
+  - Tomas elegidas: `mision_k3` y `competencia_k1`. Las cuatro tomas de cada texto Scribe las transcribe exactas.
+- **La grabación tiene cuatro congelados** (`freezedetect` sobre la fuente):
+  - 574,2–577,3 s, donde además se pierden 2 s de audio («dirigir estratégicamente»);
+  - 1127,4–1130,9 s;
+  - 1394,2–1397,7 s;
+  - 1402,6–1406,3 s.
+  Los cuatro quedan tapados con cartones a pantalla completa, en el estilo del cartón de título: competencia general,
+  los cuatro círculos de la U4 y lo que incluye cada unidad. Los de lista muestran cada renglón cuando el profe lo
+  nombra. Se renderizan con Pillow en `gjci2_editar.py`.
+- **Cartones de caja nuevos:** uno por unidad y uno de las evaluaciones calificadas (texto de la ficha), con columna de
+  580 px.
+- **Verificación:**
+  - cada pieza de la fuente editada cae en su cuadro exacto (desfase 0 contra la fuente);
+  - las 25 uniones nuevas pasan por Scribe y se leen como deben;
+  - entrega −16,1 LUFS, pico −2,9 dBTP, 713.635.390 bytes, igual byte a byte en Drive.
+- **Lección: un solo grafo de ffmpeg con 56 `trim` de la misma fuente y `concat` se cae.** Mientras pasa un cartón
+  de 30 s, el decodificador de la grabación sigue y guarda en memoria los cuadros de la pieza siguiente. Se arma una
+  pieza por archivo, con el mismo x264, y se pegan con el demuxer concat sin recodificar. Las piezas se sacan con
+  `-ss` medio cuadro antes y `trim=start_frame=15`.
+- **Lección: `trim=start_frame=N` sin `setpts=PTS-STARTPTS`** a la salida de rawvideo repite el primer cuadro hasta
+  llenar desde 0. Para medir, siempre con `setpts`.
+- La v1 sigue en Resolve como «GJ - CURSO - INICIO (v1 27-11)» (su `.drt` en `10 TIMELINE SEBASTIAN/_anteriores`).
+  En Drive, el mp4 y el `.srt` de la v1 pasaron a VIDEOS FINALIZADOS › `_anteriores` (`1OzMiWZsb11apgrHkpcfh3XMFhq33mC0K`).
+- Subtítulos: clave `gjci2`, con las correcciones de `gjci` y cuatro nuevas: «esfuerzo», «Así mismo» como en la misión
+  oficial, y «unidades 1 y 2», «unidades 3 y 4».
+
 ## Cierre del curso (4 dic 2026) — entrega provisional
 
 Pedido de Sebastián (4 dic): llegó la grabación del cierre del curso; verificarla, quitar tropiezos y rótulos leídos,
