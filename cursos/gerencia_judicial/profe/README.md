@@ -1,5 +1,41 @@
 # Gerencia judicial · videos de profe
 
+## Inicio de la U1 v2 (5 dic 2026) — los ajustes de la revisión
+
+La revisión de la DAE (pantallazo de Sebastián, 5 dic) marcó cuatro cosas en el inicio de la U1. Las cuatro quedan
+corregidas; el detalle está en `v2/edl_gju1i2.py`.
+
+| pieza | entrega · id | `.srt` | largo |
+|---|---|---|---|
+| Inicio de la unidad 1 v2 | `gerenciajudicial - U1 - INICIO-v2.mp4` · `1XO63lEHEU2E4eCHJnUn38rvAt4XTnCoZ` | `127_7yo3AV1IoIQ-_--A5uwiqQaSXHsp5` (40) | 3:05,0 · 4.436 cuadros |
+
+- **0:53, «direccionamiento estratéfico».** La «-gi-» sonaba a «f». Se cambiaron 0,34 s (del cierre de la «t» al de
+  la «c», 80,86–81,20 s de VIDEO 2) por lo mismo de VIDEO 3, que dice la misma frase (41,935–42,275 s). Los dos bordes
+  caen en oclusiones; la fuente y VIDEO 2 están alineadas a la muestra (correlación 0,999 con desfase 0). Scribe lee
+  «direccionamiento estratégico».
+- **1:43, «pausas de puntuación que no corresponden»** en el tercer tema (el pantallazo citaba el nombre del documento
+  de la unidad: «Justicia premial como herramienta de gestión: más allá de lo jurídico»). En VIDEO 2 dice «la justicia
+  premial [1,0 s] como herramienta que es de gestión, preacuerdos, allanamientos [1,1 s] a cargos… a una discreción
+  [0,6 s] reglada». Entra la misma frase de VIDEO 3 (90,30–104,70 s), dicha de corrido y con «discrecionalidad
+  reglada»: se recortó sobre FONDO 4 V2 con `recorta_cuadro.py` (escala 0,85, centro 1220, como el resto) y va en
+  plano entero, entre dos frases en plano cerrado. El nivel de habla de las dos tomas es el mismo (−24,7 contra
+  −24,4 dBFS de mediana), sin ganancia.
+- **Cartones de caja nuevos** (la v1 no llevaba gráficos en el cuerpo): uno por tema con el nombre del documento de la
+  unidad y su puntuación («Primer tema / Marco institucional y direccionamiento estratégico de la Fiscalía General de
+  la Nación», «Segundo tema / Política criminal: conceptos, instrumentos y actores», «Tercer tema / Justicia premial
+  como herramienta de gestión: más allá de lo jurídico»).
+- **«Sería recomendable indicar que se descarguen los Recursos académicos».** Cartón «Recomendación» sobre «Mi
+  recomendación: tenga a la mano la resolución…»: «Descargue los recursos académicos de la unidad. / Tenga a la mano
+  la Resolución 0412 de 2024» (así la nombran los recursos académicos de la unidad 1 en el documento: «Resolución No.
+  0412 del 10 de septiembre de 2024»).
+- **Cómo se armó.** `v2/gju1i2_editar.py recorte audio video` arma la fuente editada `01 VIDEO/gj_u1i_edit_v2.mp4`
+  (4.528 cuadros a 30 c/s, siete piezas); `plan_gju1i2.py` la compone con tramos contiguos y `v2/gju1i2_lanzar.py`
+  lanza la cadena, la entrega y los subtítulos (`gju1i2`). La línea vieja quedó como «GJ - U1 - INICIO (v1 27-11)» y
+  su `.drt` en `10 TIMELINE SEBASTIAN/_anteriores`.
+- **Entrega.** x264 CRF 18, 4.436 cuadros = línea, −16,2 LUFS, −2,9 dBTP. En Drive, copia en VIDEOS FINALIZADOS
+  verificada byte a byte contra la local (85 bloques de 1 MiB, 0 distintos); la v1 (mp4 y `.srt`) pasó a
+  `_anteriores`. Subtítulos: 40; correcciones `gju1i2` («artículos 249», «tenga a la mano», «Tendrá»).
+
 ## Bienvenida al curso v2 (5 dic 2026) — los ajustes de la revisión
 
 La DAE mandó 14 observaciones sobre la bienvenida v1 (pantallazo de Sebastián, 5 dic). Sebastián: «lo que sea
