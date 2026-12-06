@@ -12,6 +12,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from base_cr_profe import *  # noqa: E402,F401,F403
 from base_cr_profe import yefrin, CERRADO  # noqa: E402,F401
 
-globals().update(yefrin(4, 'CIERRE', 'u4_cierre.mov', [(0.0, 76.44)]))
+globals().update(yefrin(4, 'CIERRE', 'u4_cierre.mov', [(0.0, 76.40)]))
 
 ITEMS = []
