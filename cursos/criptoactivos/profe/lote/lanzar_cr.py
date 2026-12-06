@@ -13,6 +13,7 @@ Con el entorno completo (la entrega necesita el módulo de Resolve). Log: D:/DAE
 
     python lanzar_cr.py                 todo
     python lanzar_cr.py subtitulos      solo el paso 4 (para las entregas que ya estén)
+    python lanzar_cr.py solo plan_x …   los pasos 2 a 4 de esos planes, sin la limpieza
 """
 import importlib
 import json
@@ -115,7 +116,11 @@ if __name__ == '__main__':
     if sys.argv[1:2] == ['subtitulos']:
         subtitulos(esperar=False)
         sys.exit(0)
-    if not limpia():
+    if sys.argv[1:2] == ['solo']:
+        # `python lanzar_cr.py solo plan_cru2c …`: solo esos planes, sin la limpieza (el cierre de la U2, 6 dic)
+        PLANES = sys.argv[2:]
+        w('solo', PLANES)
+    elif not limpia():
         w('LIMPIA FALLO: no sigo'); sys.exit(1)
     open(T + 'cola.txt', 'w', encoding='utf-8').write('\n'.join(PLANES) + '\nFIN\n')
     hilo = threading.Thread(target=cadenas)
