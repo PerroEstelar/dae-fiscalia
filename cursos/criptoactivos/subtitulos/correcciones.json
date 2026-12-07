@@ -1,7 +1,7 @@
 {
  "_todos": [
   [
-   "\"(hash|token)\"",
+   "\"(hash|token|USDT)\"",
    "\\1"
   ],
   [
@@ -17,7 +17,7 @@
    "Yefrin"
   ],
   [
-   "\\bSP ?3168 del? 2017\\b",
+   "\\bSP ?3168(?: del? |-)2017\\b",
    "SP3168 de 2017"
   ],
   [
@@ -115,6 +115,12 @@
   [
    "\\by dos horas\\b",
    "y 2 horas"
+  ]
+ ],
+ "cru2c": [
+  [
+   "\\busos horarios\\b",
+   "husos horarios"
   ]
  ]
 }
