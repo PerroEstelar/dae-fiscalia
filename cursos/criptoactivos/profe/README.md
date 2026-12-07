@@ -27,9 +27,12 @@ Nueve archivos, copiados a `E:\DAE MASTER\PRIORIDAD 03\CURSO CRIPTOACTIVOS - VID
 | Bienvenida U4 - cripto.mov | `u4_inicio.mov` (1:42) | Yefrin | editado por él |
 | cierre U4 - cripto.mov | `u4_cierre.mov` (1:16) | Yefrin | editado por él |
 
-- **El cierre de la U2 no se puede armar.** El archivo tiene audio solo en los primeros 10 s («Hemos llegado al cierre de
-  la unidad 2, Ecosistema tecnológico y trazab…»); del 10 al 2:04 es silencio digital en los dos canales (−180 dB, medido
-  por canal en tramos de 5 s). Es el archivo tal cual está en Drive. Hay que pedirle a Yefrin que lo exporte de nuevo.
+- **El cierre de la U2 de Drive no se puede armar.** El archivo tiene audio solo en los primeros 10 s («Hemos llegado al
+  cierre de la unidad 2, Ecosistema tecnológico y trazab…»); del 10 al 2:04 es silencio digital en los dos canales (−180 dB,
+  medido por canal en tramos de 5 s). Esa noche Sebastián mandó por WhatsApp el video que faltaba (`u2_cierre_wa.mp4`,
+  1024×576, 2:07,7): es **otra edición**, no el mismo archivo con el audio arreglado (las láminas caen en otros sitios; solo
+  cinco tramos se encuentran en los dos), así que no se puede rearmar a 1080 con la imagen vieja. Va el de WhatsApp
+  escalado, legible pero más blando que los otros; si Yefrin manda el export a 1080, se rehace con `plan_cru2c.py`.
 
 ## Cómo se arma
 
@@ -49,8 +52,8 @@ Nueve archivos, copiados a `E:\DAE MASTER\PRIORIDAD 03\CURSO CRIPTOACTIVOS - VID
 ## Entregas
 
 Drive: Investigación del uso ilícito de criptoactivos › VIDEOS › **VIDEOS FINALIZADOS**
-(`1ep4JgkQp3lSX7SzjF8VdyJG2Y7HdONIH`, creada el 6 dic). Nueve videos de 1920×1080 a 23,976, con su `.srt` al lado;
-36,3 min en total. Los ids de Drive, los bytes y los cuadros quedan en `../subtitulos/manifiesto.json`.
+(`1ep4JgkQp3lSX7SzjF8VdyJG2Y7HdONIH`, creada el 6 dic). Diez videos de 1920×1080 a 23,976, con su `.srt` al lado;
+38,7 min en total. Los ids de Drive, los bytes y los cuadros quedan en `../subtitulos/manifiesto.json`.
 
 | pieza | archivo | dura | cuadros | subtítulos | video | srt |
 |---|---|---|---|---|---|---|
@@ -59,15 +62,18 @@ Drive: Investigación del uso ilícito de criptoactivos › VIDEOS › **VIDEOS 
 | U1 · inicio | criptoactivos - U1 - INICIO-v1 | 4:39 | 6.698 | 54 | `17oQH-bzcvy_SM96kowP7x1N0iVpKQDXA` | `1psv5Bkk-4JTZNB6ISJd_m2tTziI7U2yv` |
 | U1 · cierre | criptoactivos - U1 - CIERRE-v1 | 3:49 | 5.486 | 42 | `16Frd1wkNg3wt0LJzX3uE2OFMLjAiucUD` | `1n2hbBoJngh2jT4IDb3PJuElh2Ao8mrvW` |
 | U2 · inicio | criptoactivos - U2 - INICIO-v1 | 2:23 | 3.427 | 33 | `1HdKuoT3SP9R2wD9bxCsh3od9Q5mN_LWo` | `1H_cAMx4xKoXFyucYxee3F_2flzj2IT-h` |
-| U2 · cierre | — | — | — | — | **pendiente**: audio vacío desde el segundo 10 | — |
+| U2 · cierre | criptoactivos - U2 - CIERRE-v1 | 2:24 | 3.450 | 29 | `1ESSkNInFUlVTVNOgO6b-Lv5aarMvPWjG` | `1tt9gg9HudRdGJvnNIw6I02oaolSIdCn_` |
 | U3 · inicio | criptoactivos - U3 - INICIO-v1 | 4:29 | 6.443 | 50 | `1-EvDCI_wnIeOrw76pD8zywFv515BoZrc` | `1bx-Ns9cH5nbAkNdkWjQZQHZwPHIprUac` |
 | U3 · cierre | criptoactivos - U3 - CIERRE-v1 | 3:59 | 5.728 | 44 | `1DRHgdWqh2Nb0iBFe-oyUDpCL6ydJ-_i_` | `1qkU1LImLmwERoThTw-RAj1NVs4-CoDVd` |
 | U4 · inicio | criptoactivos - U4 - INICIO-v1 | 1:59 | 2.842 | 27 | `1ZxCKl3p5JFIGgmh7AzEfdRjN0Atg9S6t` | `1VzHZve35NuiE28UsrIZnZWS3Zfha_k8r` |
 | U4 · cierre | criptoactivos - U4 - CIERRE-v1 | 1:33 | 2.219 | 22 | `1n1OpAvEj9ZmmkyMXFaIn92kkZRvIdi9t` | `1XeLpI684rl1tnCUGs6OpGie8SJEuAa_C` |
 
-- **Comprobado:** cuadros del MP4 = cuadros de la línea; −16,0 a −16,2 LUFS y picos de −2,9 a −3,0 dBTP en las nueve.
+- **Comprobado:** cuadros del MP4 = cuadros de la línea; −16,0 a −16,2 LUFS y picos de −2,6 a −3,0 dBTP en los diez.
   En Drive, copia en el servidor de cada video bajada por Drive para escritorio y comparada con la local en bloques de
-  1 MiB: 0 distintos en las nueve; los `.srt` iguales a los locales.
+  1 MiB: 0 distintos en los diez; los `.srt` iguales a los locales.
 - **Subtítulos:** Scribe + `../subtitulos/correcciones.json`. Las correcciones van sobre las palabras crudas (números
   en letras, muletillas adentro), así que cada patrón se escribe corto y dentro de un tramo sin pausa. Se dejó como se
-  oye: U2 inicio «bajo el estricto de las garantías procesales».
+  oye: U2 inicio «bajo el estricto de las garantías procesales»; U2 cierre «Excluimos las transferencias ejecutadas, la
+  operación fallida…» y «dentro de la venta consultada» (su lámina dice «ventana»; Scribe oye «venta» dos veces, también
+  sobre el tramo solo). Corregido: «husos horarios», `USDT` sin comillas (Scribe lo devuelve entre comillas) y
+  «SP3168-2017» → «SP3168 de 2017», como la lámina.
